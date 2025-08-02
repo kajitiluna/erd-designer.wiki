@@ -1,5 +1,9 @@
 # ERD Designer 利用マニュアル
 
+<!-- https://docs.github.com/ja/get-started/writing-on-github/getting-started-with-writing-and-formatting-on-github/basic-writing-and-formatting-syntax#alerts -->
+> [!NOTE]
+> 本マニュアルは作成中のため、誤った記載が含まれる可能性があります。
+
 ## 3. 基本操作とインターフェース
 
 ### 3.1 プロジェクトの作成と管理
