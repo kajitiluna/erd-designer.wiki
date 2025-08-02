@@ -34,7 +34,7 @@ ERD Designer は、用途や環境に応じて3つの利用モードを提供し
 
 1. **オンラインツール** : [kajitiluna.github.io/erd-designer](https://kajitiluna.github.io/erd-designer) にアクセスすることで、ブラウザ上ですぐに利用を開始できます。インストール作業は不要で、最も手軽に始められる方法です。
 
-2. **Google Drive App** : Google Workspace Marketplaceからインストールすることで、Google Drive 上で ERD Designer の作業内容を記録する erd ファイルを保存・管理できます。チームでの共有やバックアップが容易になります。
+2. **Google Drive App** : [ERD Designer - Google Workspace Marketplace](https://workspace.google.com/marketplace/app/erd_designer/952307856491) からインストールすることで、Google Drive 上で ERD Designer の作業内容を記録する erd ファイルを保存・管理できます。チームでの共有やバックアップが容易になります。
 
 **前提条件とターゲットユーザー**
 
