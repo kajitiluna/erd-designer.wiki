@@ -2,7 +2,14 @@
 
 <!-- https://docs.github.com/ja/get-started/writing-on-github/getting-started-with-writing-and-formatting-on-github/basic-writing-and-formatting-syntax#alerts -->
 > [!NOTE]
-> 本マニュアルは作成中のため、誤った記載が含まれる可能性があります。
+> 本マニュアルは作成中のため、誤った記載が含まれている可能性があります。
+
+#### マニュアル目次
+
+- [1. はじめに](https://github.com/kajitiluna/erd-designer/wiki/JP%E2%80%901.-Introduction)
+- [2. クイックスタートガイド](https://github.com/kajitiluna/erd-designer/wiki/JP%E2%80%902.-Quick-Start)
+- [3. 基本操作とインターフェース](https://github.com/kajitiluna/erd-designer/wiki/JP%E2%80%903.-Manual)
+
 
 ## 3. 基本操作とインターフェース
 
