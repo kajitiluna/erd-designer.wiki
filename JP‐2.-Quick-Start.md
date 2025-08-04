@@ -19,14 +19,18 @@ ERD Designer で新しい ER 図を作成する手順をご説明します。
 
 1. **ツールへのアクセス** :  Webブラウザで[kajitiluna.github.io/erd-designer](https://kajitiluna.github.io/erd-designer)にアクセスします。
 
-2. **新規作成の開始** : メイン画面に表示される「**Create New ER Diagram**」ボタンをクリックします。
+  <img width="685" height="593" alt="2_1 start" src="https://github.com/user-attachments/assets/82f6a7ae-2a52-455c-81d5-1f005f0f4344" />
+
+
+2. **新規作成の開始** : スタート画面に表示される「**CREATE NEW ER DIAGRAM**」ボタンをクリックします。
 
 3. **プロジェクト設定** : 表示されるダイアログで以下の項目を設定します。
    - **Diagram name** : プロジェクト名やシステム名など、わかりやすい名前を入力します（例 : 「ECサイト_ユーザー管理」）
-   - **Database type** : 対象となるデータベース管理システムを選択します（PostgreSQL, MySQL, MS SQL Server）
+   - **Database** : 対象となるデータベース管理システムを選択します（PostgreSQL, MySQL, MS SQL Server）
 
-4. **作成完了** :
-  「**Create**」ボタンをクリックすると、新しい ER 図のキャンバスが表示され、設計作業を開始できます。
+4. **作成完了** :「**START DESIGN ER DIAGRAM.**」ボタンをクリックすると、新しい ER 図のキャンバスが表示され、設計作業を開始できます。
+
+   <img width="905" height="552" alt="2_2 canvas" src="https://github.com/user-attachments/assets/65eba159-9fd1-4484-b7a7-544f1ed5794a" />
 
 
 ### 2.2 最初の ER 図作成（5分で完了）
@@ -35,10 +39,14 @@ ERD Designer で新しい ER 図を作成する手順をご説明します。
 
 **ステップ1 : ユーザーテーブルの作成（1分）**
 
-1. キャンバス上の空いている場所で右クリックします
-2. 表示されるコンテキストメニューから「**Add Table**」を選択します
+1. 左操作メニューから「**TABLE**」を選択します
+2. キャンバス上の空いている場所でクリックします
 3. テーブル名入力欄に「users」と入力します
-4. Enterキーを押してテーブル作成を確定します
+
+   <img width="900" height="550" alt="2_3 add-table" src="https://github.com/user-attachments/assets/bb16647f-de07-4970-a627-2f6e3db7af2e" />
+
+4. 「**OK**」をクリックして、テーブル作成を確定します。もしくは、テキストフィールドにフォーカスされているときにEnterキーを押下しても構いません。
+
 
 **ステップ2 : ユーザーテーブルのカラム定義（2分）**
 
@@ -53,6 +61,9 @@ ERD Designer で新しい ER 図を作成する手順をご説明します。
    created_at: データ型 TIMESTAMP, DEFAULT CURRENT_TIMESTAMP
    updated_at: データ型 TIMESTAMP, DEFAULT CURRENT_TIMESTAMP
    ```
+
+   <img width="932" height="653" alt="2_4 add-columns" src="https://github.com/user-attachments/assets/f1da7533-05fd-4e19-938b-45cbb6b81d84" />
+
 
 3. 各カラムの設定が完了したら、「**OK**」ボタンをクリックして変更を保存します
 
