@@ -21,6 +21,9 @@ ERD Designer で新しい ER 図を作成する手順をご説明します。
 
   <img width="685" height="593" alt="2_1 start" src="https://github.com/user-attachments/assets/82f6a7ae-2a52-455c-81d5-1f005f0f4344" />
 
+  > [!NOTE]
+  > ERD Designer はブラウザの IndexedDB を使用してドキュメントをローカルに保存するため、IndexedDB の使用許可に関する通知が表示される場合があります。
+
 
 2. **新規作成の開始** : スタート画面に表示される「**CREATE NEW ER DIAGRAM**」ボタンをクリックします。
 
