@@ -11,6 +11,9 @@ This tool is inspired by [ERMaster](https://ermaster.sourceforge.net/index.html)
 > **This page is currently under preparation.**
 
 - English
+  - [1. Introduction](https://github.com/kajitiluna/erd-designer/wiki/EN%E2%80%901.-Introduction)
+  - [2. Quick Start Guide](https://github.com/kajitiluna/erd-designer/wiki/EN%E2%80%902.-Quick-Start)
+  - [3. Basic Operations and Interface](https://github.com/kajitiluna/erd-designer/wiki/EN%E2%80%903.-Manual)
 - 日本語
   - [1. はじめに](https://github.com/kajitiluna/erd-designer/wiki/JP%E2%80%901.-Introduction)
   - [2. クイックスタートガイド](https://github.com/kajitiluna/erd-designer/wiki/JP%E2%80%902.-Quick-Start)
