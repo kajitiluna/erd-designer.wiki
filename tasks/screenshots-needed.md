@@ -110,24 +110,60 @@
   - Save to ERD File
 - **サイズ**: 300x300px
 
-### 2.5 インポート (新規)
+### 2.5 SQLスクリプトの生成と出力 (更新済み)
+
+#### 📸 export-ddl-dialog.png
+- **状態**: ⭐ 新規作成（高優先度）
+- **内容**:
+  - Export DDLダイアログ
+  - ファイル名入力欄
+  - オプション (Tables, Indexes, Foreign Keys, Comments, **Schemas**)
+  - "EXPORT DDL"ボタン
+- **サイズ**: 600x500px
+- **注意**: Schemasオプションが追加されたことを明示
+
+### 2.6 ERDファイルの保存と読み込み (新規追加済み)
+
+#### 📸 export-erd-menu.png
+- **状態**: ⭐ 新規作成（中優先度）
+- **内容**:
+  - Exportメニューから"Save to ERD File"を選択
+  - ファイル保存ダイアログ
+- **サイズ**: 600x400px
+
+#### 📸 import-erd-menu.png
+- **状態**: ⭐ 新規作成（中優先度）
+- **内容**:
+  - Importメニューから"Import from ERD File"を選択
+  - ファイル選択ダイアログ
+- **サイズ**: 600x400px
+
+### 2.7 DDLからのインポート (新規追加済み)
 
 #### 📸 import-menu.png
-- **状態**: ⭐ 新規作成
+- **状態**: ⭐ 新規作成（高優先度）
 - **内容**:
   - Importメニュー展開状態
   - Import from ERD File
-  - Import from DDL
+  - Import from DDL (Experimentalラベル付き)
 - **サイズ**: 300x200px
 
 #### 📸 import-ddl-dialog.png
-- **状態**: ⭐ 新規作成
+- **状態**: ⭐ 新規作成（高優先度）
 - **内容**:
   - Import from DDLダイアログ
-  - DDL入力欄
-  - Comment Separator設定
-  - "Check DDL"ボタン
+  - DDL入力欄（またはファイル選択）
+  - Comment Separator設定フィールド
+  - "IMPORT"ボタン
 - **サイズ**: 800x600px
+
+#### 📸 import-ddl-with-comment-separator.png
+- **状態**: ⭐ 新規作成（中優先度）
+- **内容**:
+  - Comment Separator機能の説明用
+  - 入力例: `|` または `:` 等
+  - コメントから論理名が抽出される様子
+- **サイズ**: 700x500px
 
 ---
 
@@ -198,94 +234,217 @@
   - 参照整合性オプション
 - **サイズ**: 700x600px
 
-### 7. Memo機能 (新規)
+### 7. Memo機能 (新規追加済み - 第7章)
+
+#### 📸 memo-mode-icon.png
+- **状態**: ⭐ 新規作成（高優先度）
+- **内容**:
+  - 編集モードパネルのMEMOモードアイコン
+  - 選択状態の表示
+- **サイズ**: 200x200px
 
 #### 📸 memo-creation.png
-- **状態**: ⭐ 新規作成
+- **状態**: ⭐ 新規作成（高優先度）
 - **内容**:
-  - MEMOモード選択
-  - キャンバス上でのメモ配置
-- **サイズ**: 600x400px
+  - MEMOモード選択状態
+  - キャンバス上でのメモ配置（クリック後）
+  - メモ作成ダイアログ
+- **サイズ**: 700x500px
 
 #### 📸 memo-edit-dialog.png
-- **状態**: ⭐ 新規作成
+- **状態**: ⭐ 新規作成（高優先度）
 - **内容**:
-  - メモ編集ダイアログ
-  - テキスト入力
-  - フォントサイズ、色の設定
-  - Foreground/Background選択
-- **サイズ**: 500x600px
+  - メモ編集ダイアログ全体
+  - テキスト入力欄（複数行）
+  - フォントサイズ選択
+  - 色選択（カラーパレット）
+  - サイズ調整
+  - Foreground/Background ラジオボタン
+- **サイズ**: 500x700px
 
-#### 📸 memo-grouping-example.png
-- **状態**: ⭐ 新規作成
+#### 📸 memo-foreground-example.png
+- **状態**: ⭐ 新規作成（中優先度）
 - **内容**:
-  - メモをBackgroundにしてテーブルグループを囲む例
-  - 実際の使用例
-- **サイズ**: 800x600px
+  - Foregroundモードのメモ例
+  - テーブルの上に重なる様子
+  - 注釈として使用している例
+- **サイズ**: 600x400px
 
-### 8. Schema管理 (新規)
-
-#### 📸 schema-list-dialog.png
-- **状態**: ⭐ 新規作成
+#### 📸 memo-background-grouping.png
+- **状態**: ⭐ 新規作成（高優先度）
 - **内容**:
-  - Schema一覧ダイアログ
-  - 既存Schemaのリスト
+  - Backgroundモードのメモ例
+  - 複数のテーブルを囲んでグルーピング
+  - 「ユーザー管理モジュール」等のラベル
+  - 実用的な使用例
+- **サイズ**: 900x600px
+
+### 8. Schema管理 (新規追加済み - 第8章)
+
+#### 📸 settings-button.png
+- **状態**: ⭐ 新規作成（中優先度）
+- **内容**:
+  - 画面右上の設定ボタン（⚙️）
+  - クリック可能であることを示す
+- **サイズ**: 200x150px
+
+#### 📸 schema-management-settings.png
+- **状態**: ⭐ 新規作成（高優先度）
+- **内容**:
+  - 設定画面内の「Schema Management」セクション
+  - Schema一覧
   - "Add Schema"ボタン
   - 編集・削除アイコン
-- **サイズ**: 600x500px
+- **サイズ**: 700x500px
 
-#### 📸 schema-edit-dialog.png
-- **状態**: ⭐ 新規作成
+#### 📸 schema-create-dialog.png
+- **状態**: ⭐ 新規作成（高優先度）
 - **内容**:
-  - Schema編集ダイアログ
-  - Schema名入力
+  - Schema作成ダイアログ
+  - Schema名入力フィールド
+  - OKボタン
 - **サイズ**: 400x300px
 
-### 11.2 DDLインポート (新規)
-
-#### 📸 ddl-import-step1.png
-- **状態**: ⭐ 新規作成
+#### 📸 table-schema-assignment.png
+- **状態**: ⭐ 新規作成（高優先度）
 - **内容**:
-  - DDL入力画面
+  - テーブル編集ダイアログ
+  - Schemaフィールドのドロップダウン
+  - 利用可能なSchema一覧
+- **サイズ**: 700x500px
+
+#### 📸 schema-in-ddl.png
+- **状態**: ⭐ 新規作成（中優先度）
+- **内容**:
+  - DDLエクスポート結果
+  - スキーマ名を含むCREATE TABLE文
+  - 例: `CREATE TABLE user_management.users (...)`
+- **サイズ**: 800x400px
+
+### 10. Import機能 (新規追加済み - 第10章)
+
+#### 📸 import-menu-expanded.png
+- **状態**: ⭐ 新規作成（高優先度）
+- **内容**:
+  - Importメニュー完全展開
+  - Import from ERD File
+  - Import from DDL (Experimental)
+  - 各メニュー項目が明確に見える
+- **サイズ**: 350x250px
+
+#### 📸 erd-file-import-dialog.png
+- **状態**: ⭐ 新規作成（中優先度）
+- **内容**:
+  - ERDファイル選択ダイアログ
+  - .erdファイルの選択
+  - インポートボタン
+- **サイズ**: 600x400px
+
+#### 📸 ddl-import-full-dialog.png
+- **状態**: ⭐ 新規作成（高優先度）
+- **内容**:
+  - DDLインポートダイアログ全体
+  - DDL入力欄（テキストエリア）またはファイル選択
+  - Comment Separator入力フィールド
   - サンプルDDLを入力した状態
-- **サイズ**: 800x600px
-
-#### 📸 ddl-import-step2.png
-- **状態**: ⭐ 新規作成
-- **内容**:
-  - Check DDL実行後の結果画面
-  - 成功/警告/エラーの表示
+  - "IMPORT"ボタン
 - **サイズ**: 900x700px
 
-#### 📸 ddl-import-result.png
-- **状態**: ⭐ 新規作成
+#### 📸 comment-separator-example.png
+- **状態**: ⭐ 新規作成（中優先度）
 - **内容**:
-  - インポート完了後のキャンバス
+  - Comment Separatorの具体例
+  - 入力: `COMMENT ON COLUMN users.username IS 'ユーザー名 | ログイン時に使用';`
+  - Separator: `|`
+  - 結果: 論理名「ユーザー名」、説明「ログイン時に使用」
+- **サイズ**: 800x300px
+
+#### 📸 ddl-import-success.png
+- **状態**: ⭐ 新規作成（高優先度）
+- **内容**:
+  - DDLインポート成功後のキャンバス
   - 生成されたテーブルとリレーション
+  - 自動配置された様子
 - **サイズ**: 1200x800px
+
+#### 📸 ddl-import-warning.png
+- **状態**: ⭐ 新規作成（中優先度）
+- **内容**:
+  - DDLインポート時の警告メッセージ例
+  - 一部の構文が解析できなかった場合
+  - Warningダイアログ
+- **サイズ**: 600x400px
+
+### 12. ベストプラクティス (新規追加済み - 第12章)
+
+#### 📸 naming-convention-example.png
+- **状態**: ⭐ 新規作成（低優先度）
+- **内容**:
+  - 命名規則の良い例と悪い例
+  - テーブル名、カラム名の例
+  - スネークケースの使用例
+- **サイズ**: 800x500px
+- **注**: 図解やテキストベースでも可
+
+#### 📸 normalization-example.png
+- **状態**: ⭐ 新規作成（低優先度）
+- **内容**:
+  - 正規化の例
+  - 正規化前と後のテーブル構造
+- **サイズ**: 900x600px
+- **注**: 図解やテキストベースでも可
 
 ---
 
-## 優先度
+## 優先度（2025-10-18更新）
 
-### 🔴 高優先度 (必須)
+### 🔴 高優先度 (必須 - 新機能の説明に不可欠)
 
-1. `edit-modes-panel.png` - 編集モードの説明に必須
-2. `export-ddl-dialog.png` - DDLエクスポート説明に必須
-3. `import-ddl-dialog.png` - DDLインポート説明に必須
-4. `schema-list-dialog.png` - Schema機能説明に必須
-5. `memo-edit-dialog.png` - Memo機能説明に必須
+**JP-2関連**
+1. `edit-modes-panel.png` - 編集モード（2.3）の説明に必須
+2. `export-ddl-dialog.png` - DDLエクスポート（2.5）のSchemasオプション説明に必須
+3. `import-menu.png` - インポートメニュー（2.6, 2.7）の説明に必須
+4. `import-ddl-dialog.png` - DDLインポート（2.7）の説明に必須
 
-### 🟡 中優先度 (重要)
+**JP-3関連**
+5. `memo-edit-dialog.png` - Memo機能（第7章）の説明に必須
+6. `memo-background-grouping.png` - Memo活用例（第7章）に必須
+7. `schema-management-settings.png` - Schema管理（第8章）の説明に必須
+8. `schema-create-dialog.png` - Schema作成（第8章）の説明に必須
+9. `table-schema-assignment.png` - テーブルへのSchema割り当て（第8章）に必須
+10. `ddl-import-full-dialog.png` - DDLインポート詳細（第10章）の説明に必須
+11. `ddl-import-success.png` - DDLインポート結果（第10章）の説明に必須
 
-1. `export-menu.png` / `import-menu.png` - メニュー構成の説明
-2. `table-properties-dialog.png` - Schema設定の説明
-3. `relation-edit-dialog.png` - リレーション詳細説明
-4. `memo-grouping-example.png` - Memo活用例
+### 🟡 中優先度 (重要 - ユーザー理解を助ける)
 
-### 🟢 低優先度 (既存画像の更新)
+**JP-2関連**
+1. `export-erd-menu.png` - ERDファイル保存（2.6）の説明
+2. `import-erd-menu.png` - ERDファイル読み込み（2.6）の説明
+3. `import-ddl-with-comment-separator.png` - Comment Separator機能（2.7）の説明
 
-1. 既存のスクリーンショットの確認と更新
+**JP-3関連**
+4. `memo-mode-icon.png` - MEMOモードアイコン
+5. `memo-creation.png` - Memo作成手順
+6. `memo-foreground-example.png` - Foregroundモードの例
+7. `settings-button.png` - 設定画面へのアクセス
+8. `schema-in-ddl.png` - DDL出力結果のSchema表示
+9. `erd-file-import-dialog.png` - ERDファイルインポート
+10. `comment-separator-example.png` - Comment Separator具体例
+11. `ddl-import-warning.png` - DDLインポート警告例
+12. `table-properties-dialog.png` - テーブルプロパティとSchema設定
+13. `relation-edit-dialog.png` - リレーション詳細設定
+
+### 🟢 低優先度 (補足・既存画像の更新)
+
+**既存スクリーンショットの確認**
+1. `start-screen.png` (2_1 start.png) - 最新UIとの整合性確認
+2. `canvas-overview.png` (2_2 canvas.png) - 編集モードパネルの確認
+3. `table-creation.png` (2_3 add-table.png) - 最新UIとの整合性確認
+4. `column-definition.png` (2_4 add-columns.png) - 最新UIとの整合性確認
+
+**補足図**
+5. `naming-convention-example.png` - ベストプラクティス（第12章）
+6. `normalization-example.png` - 正規化の例（第12章）
 
 ---
 
@@ -313,34 +472,74 @@
 
 ---
 
-## 撮影スケジュール案
+## 撮影スケジュール案（2025-10-18更新）
 
-### Phase 1: 高優先度 (1-2時間)
+### Phase 1: 高優先度（新機能の必須画像） - 2-3時間
 
+**編集モードとメニュー**
 - [ ] edit-modes-panel.png
-- [ ] export-ddl-dialog.png
-- [ ] import-ddl-dialog.png
-- [ ] schema-list-dialog.png
-- [ ] memo-edit-dialog.png
-
-### Phase 2: 中優先度 (2-3時間)
-
-- [ ] export-menu.png
 - [ ] import-menu.png
+
+**DDLエクスポート・インポート**
+- [ ] export-ddl-dialog.png（Schemasオプション付き）
+- [ ] import-ddl-dialog.png → `ddl-import-full-dialog.png`に変更
+- [ ] ddl-import-success.png
+
+**Memo機能（第7章）**
+- [ ] memo-edit-dialog.png
+- [ ] memo-background-grouping.png
+
+**Schema管理（第8章）**
+- [ ] schema-management-settings.png
+- [ ] schema-create-dialog.png
+- [ ] table-schema-assignment.png
+
+### Phase 2: 中優先度（理解を助ける画像） - 2-3時間
+
+**ERDファイル管理**
+- [ ] export-erd-menu.png
+- [ ] import-erd-menu.png
+
+**DDLインポート補足**
+- [ ] import-ddl-with-comment-separator.png
+- [ ] comment-separator-example.png
+- [ ] ddl-import-warning.png
+
+**Memo機能補足**
+- [ ] memo-mode-icon.png
+- [ ] memo-creation.png
+- [ ] memo-foreground-example.png
+
+**Schema管理補足**
+- [ ] settings-button.png
+- [ ] schema-in-ddl.png
+
+**その他**
+- [ ] erd-file-import-dialog.png
 - [ ] table-properties-dialog.png
 - [ ] relation-edit-dialog.png
-- [ ] memo-grouping-example.png
 
-### Phase 3: 既存画像の確認 (1-2時間)
+### Phase 3: 既存画像の確認と更新 - 1-2時間
 
-- [ ] 既存のスクリーンショットをすべて確認
-- [ ] 更新が必要な画像をリストアップ
-- [ ] 再撮影
+- [ ] start-screen.png (2_1 start.png) - 最新UIとの整合性確認
+- [ ] canvas-overview.png (2_2 canvas.png) - 編集モードパネルの確認
+- [ ] table-creation.png (2_3 add-table.png) - 確認
+- [ ] column-definition.png (2_4 add-columns.png) - 確認
+- [ ] 更新が必要な場合は再撮影
 
-### Phase 4: その他 (必要に応じて)
+### Phase 4: 補足図（必要に応じて） - 1時間
 
-- [ ] 残りの新規スクリーンショット
-- [ ] 補足説明用の図
+- [ ] naming-convention-example.png（ベストプラクティス）
+- [ ] normalization-example.png（ベストプラクティス）
+- [ ] その他、説明を補足する図
+
+### 合計推定時間: 6-9時間
+
+**推奨アプローチ**:
+1. Phase 1を優先的に完了させる（最も重要）
+2. 撮影した画像をドキュメントに即座に挿入してレビュー
+3. 問題があれば即座に再撮影
+4. Phase 2以降は段階的に進める
 
 ---
 
@@ -348,29 +547,75 @@
 
 ### 撮影前
 
-- [ ] 最新のアプリケーションを使用
+- [ ] 最新のアプリケーションを起動（`npm run dev`）
+- [ ] ブラウザのズームレベルを100%に設定
 - [ ] サンプルデータを準備
-- [ ] 画面サイズとズームレベルを統一
+  - テーブル: users, posts, comments, categories
+  - カラム: id, name, email, created_at, updated_at
+  - Schema: user_management, content_management
+- [ ] 画面サイズを統一（推奨: 1920x1080）
 
 ### 撮影時
 
-- [ ] 解像度を確認
-- [ ] 不要な部分をトリミング
-- [ ] 明瞭に表示されているか確認
+- [ ] 解像度を確認（Retina対応の場合2倍）
+- [ ] 不要な部分（タスクバー、通知等）をトリミング
+- [ ] テキストが明瞭に読めるか確認
+- [ ] ダイアログやメニューが完全に表示されているか確認
+- [ ] 余白が適切か確認
 
 ### 撮影後
 
-- [ ] ファイル名を規則通りに設定
-- [ ] 適切なディレクトリに保存
+- [ ] ファイル名を命名規則通りに設定
+- [ ] PNGフォーマットで保存
+- [ ] 適度に圧縮（品質90%程度）
+- [ ] `images/`ディレクトリに保存
 - [ ] 代替テキストを準備
 - [ ] ドキュメントに挿入
+- [ ] プレビューで確認
+
+### ドキュメント挿入時
+
+- [ ] Markdownの画像構文を使用: `![代替テキスト](画像パス)`
+- [ ] 代替テキストは内容を簡潔に説明
+- [ ] 画像の前後に説明文を追加
+- [ ] 必要に応じてキャプションを追加
 
 ---
 
-## 次のアクション
+## 次のアクション（2025-10-18時点）
 
-1. Phase 1の高優先度画像から撮影開始
-2. 撮影した画像をドキュメントに挿入
-3. ユーザビリティを確認
-4. 必要に応じて再撮影
+### 即座に実施すべき作業
+
+1. ✅ **ドキュメント更新完了**（JP-1, JP-2, JP-3）
+2. ✅ **チェックリスト更新完了**（本ファイル含む）
+3. 🔄 **Phase 1スクリーンショット撮影開始**
+   - 高優先度の11枚から着手
+   - 推定時間: 2-3時間
+
+### 今週中に完了すべき作業
+
+4. Phase 1スクリーンショットのドキュメント挿入
+5. Phase 2スクリーンショット撮影（中優先度）
+6. 実装との整合性確認
+
+### 今後検討すべき作業
+
+7. Phase 3: 既存画像の更新
+8. Phase 4: 補足図の作成
+9. Home.mdの更新
+10. 最終レビューとリンクチェック
+
+---
+
+## 進捗管理
+
+| フェーズ | 画像数 | 完了数 | 進捗率 | ステータス |
+|---------|--------|--------|--------|-----------|
+| Phase 1 | 11枚 | 0枚 | 0% | ⏳ 未着手 |
+| Phase 2 | 13枚 | 0枚 | 0% | ⏳ 未着手 |
+| Phase 3 | 4枚 | 0枚 | 0% | ⏳ 未着手 |
+| Phase 4 | 2枚 | 0枚 | 0% | ⏳ 未着手 |
+| **合計** | **30枚** | **0枚** | **0%** | ⏳ 未着手 |
+
+**最終更新**: 2025-10-18
 
