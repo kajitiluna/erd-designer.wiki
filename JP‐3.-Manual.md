@@ -6,9 +6,9 @@
 
 #### マニュアル目次
 
-- [1. はじめに](JP‐1.-Introduction.md)
-- [2. クイックスタートガイド](JP‐2.-Quick-Start.md)
-- [3. 基本操作とインターフェース](JP‐3.-Manual.md)
+- [1. はじめに](https://github.com/kajitiluna/erd-designer/wiki/JP%E2%80%901.-Introduction)
+- [2. クイックスタートガイド](https://github.com/kajitiluna/erd-designer/wiki/JP%E2%80%902.-Quick-Start)
+- [3. 基本操作とインターフェース](https://github.com/kajitiluna/erd-designer/wiki/JP%E2%80%903.-Manual)
 
 
 ## 3. 基本操作とインターフェース
@@ -107,10 +107,10 @@ ERD Designer には強力な自動保存機能が組み込まれており、作�
 - **機能**: 新規作成するテーブルやメモの背景色を設定
 - **用途**: テーブルやメモ作成時のデフォルト色を事前に決めることで、作業効率を向上
 
-##### Perspective（表示切り替え）選択
+##### Perspective （表示切り替え） 選択
 - **機能**: 作成した Perspective を選択して、表示するテーブルとメモを切り替え
 - **用途**: 大規模な ER 図で特定の機能やモジュールに焦点を当てて作業
-- **詳細**: [11. Perspective（視点管理）](#11-perspective視点管理) セクションを参照
+- **詳細**: [11. Perspective](#11-perspective) セクションを参照
 
 ##### アンドゥ/リドゥ コントロール
 - **アンドゥ**: 最後のアクションを元に戻す（Ctrl+Z, Cmd+Z）
@@ -1112,9 +1112,9 @@ CREATE TABLE user_management.users (
 
 
 
-## 11. Perspective (表示切り替え)
+## 11. Perspective
 
-### 11.1 Perspective とは
+### 11.1 Perspective (表示切り替え) とは
 
 Perspective は、ER 図内のテーブルとメモを機能別・目的別など応じて論理的にグループ化し、表示を切り替えることができる機能です。大規模な ER 図において、必要な情報だけを表示して作業効率を向上させることができます。
 

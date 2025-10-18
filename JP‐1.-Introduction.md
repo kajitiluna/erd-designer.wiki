@@ -6,9 +6,9 @@
 
 #### マニュアル目次
 
-- [1. はじめに](JP‐1.-Introduction.md)
-- [2. クイックスタートガイド](JP‐2.-Quick-Start.md)
-- [3. 基本操作とインターフェース](JP‐3.-Manual.md)
+- [1. はじめに](https://github.com/kajitiluna/erd-designer/wiki/JP%E2%80%901.-Introduction)
+- [2. クイックスタートガイド](https://github.com/kajitiluna/erd-designer/wiki/JP%E2%80%902.-Quick-Start)
+- [3. 基本操作とインターフェース](https://github.com/kajitiluna/erd-designer/wiki/JP%E2%80%903.-Manual)
 
 
 ## 1. はじめに
