@@ -25,13 +25,13 @@ This section explains how to create a new ER diagram in ERD Designer.
     > ERD Designer uses the browser's IndexedDB to save documents locally, so you may see a notification about allowing IndexedDB usage.
 
 
-2. **Start Creating**: Click the "**CREATE NEW ER DIAGRAM**" button displayed on the start screen.
+2. **Start Creating**: Click the "**Create New ER Diagram**" button displayed on the start screen.
 
 3. **Project Settings**: Configure the following items in the displayed dialog:
   - **Diagram name**: Enter an easily identifiable name, such as a project name or system name (e.g., "E-commerce_User_Management")
   - **Database**: Select the target database management system (PostgreSQL, MySQL, MS SQL Server)
 
-4. **Complete Creation**: Click the "**START DESIGN ER DIAGRAM.**" button to display a new ER diagram canvas and begin design work.
+4. **Complete Creation**: Click the "**Start design ER Diagram.**" button to display a new ER diagram canvas and begin design work.
 
     <img width="800" height="600" alt="canvas" src="images/2-02_canvas.png" />
 
@@ -181,7 +181,7 @@ You can save designed ER diagrams as files and load them later. This is convenie
 > [!IMPORTANT]
 > ERD file import is only supported in the online tool.
 
-1. On the online tool top screen, select "**IMPORT FROM ERD FILE**".
+1. On the online tool top screen, select "**Import from .erd file**".
 2. Select the saved `.erd` file.
 3. The ER diagram will be restored, and you can continue editing.
 

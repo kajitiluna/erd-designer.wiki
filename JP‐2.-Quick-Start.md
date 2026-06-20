@@ -25,13 +25,13 @@ ERD Designer で新しい ER 図を作成する手順をご説明します。
     > ERD Designer はブラウザの IndexedDB を使用してドキュメントをローカルに保存するため、IndexedDB の使用許可に関する通知が表示される場合があります。
 
 
-2. **新規作成の開始** : スタート画面に表示される「**CREATE NEW ER DIAGRAM**」ボタンをクリックします。
+2. **新規作成の開始** : スタート画面に表示される「**Create New ER Diagram**」ボタンをクリックします。
 
 3. **プロジェクト設定** : 表示されるダイアログで以下の項目を設定します。
   - **Diagram name** : プロジェクト名やシステム名など、わかりやすい名前を入力します（例 : 「ECサイト_ユーザー管理」）
   - **Database** : 対象となるデータベース管理システムを選択します（PostgreSQL, MySQL, MS SQL Server）
 
-4. **作成完了** :「**START DESIGN ER DIAGRAM.**」ボタンをクリックすると、新しい ER 図のキャンバスが表示され、設計作業を開始できます。
+4. **作成完了** :「**Start design ER Diagram.**」ボタンをクリックすると、新しい ER 図のキャンバスが表示され、設計作業を開始できます。
 
     <img width="800" height="600" alt="canvas" src="images/2-02_canvas.png" />
 
@@ -181,7 +181,7 @@ ERD Designer には、異なる目的に応じた5つの編集モードがあり
 > [!IMPORTANT]
 > ERD ファイルのインポートはオンラインツールのみサポートしています。
 
-1. オンラインツール Top 画面にて「**IMPORT FROM ERD FILE**」を選択します。
+1. オンラインツール Top 画面にて「**Import from .erd file**」を選択します。
 2. 保存した `.erd` ファイルを選択します。
 3. ER 図が復元され、編集を続行できます。
 
