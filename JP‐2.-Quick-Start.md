@@ -1,204 +1,205 @@
-# ERD Designer 利用マニュアル
+# 2. クイックスタート
 
-<!-- https://docs.github.com/ja/get-started/writing-on-github/getting-started-with-writing-and-formatting-on-github/basic-writing-and-formatting-syntax#alerts -->
+> 前: [1. はじめに](https://github.com/kajitiluna/erd-designer/wiki/JP%E2%80%901.-Introduction) ／
+> 次: [3. 画面と基本操作](https://github.com/kajitiluna/erd-designer/wiki/JP%E2%80%903.-Screen-Guide)
+
+## 2.1 まずサンプルを開いてみる
+
+図を描く前に動きを確かめたい場合は、スタート画面の「**Open sample diagram**」をクリックしてください。EC サイトを題材にした ER 図がその場で開きます。テーブルの移動、カラムの編集、DDL 出力などを一通り試せます。
+
 > [!NOTE]
-> 本マニュアルは作成中のため、誤った記載が含まれている可能性があります。
+> サンプルを読み込めなかった場合はエラーメッセージが表示されます。ネットワークを確認して再度お試しください。
 
-#### マニュアル目次
+## 2.2 新規 ER 図の作成
 
-- [1. はじめに](https://github.com/kajitiluna/erd-designer/wiki/JP%E2%80%901.-Introduction)
-- [2. クイックスタートガイド](https://github.com/kajitiluna/erd-designer/wiki/JP%E2%80%902.-Quick-Start)
-- [3. 基本操作とインターフェース](https://github.com/kajitiluna/erd-designer/wiki/JP%E2%80%903.-Manual)
+1. **ツールへのアクセス**: ブラウザで [kajitiluna.github.io/erd-designer](https://kajitiluna.github.io/erd-designer) を開きます。
 
+   ![start page](images/2-01_start.png)
 
-## 2. クイックスタートガイド
+   > [!NOTE]
+   > ERD Designer はドキュメントの保存にブラウザの IndexedDB を利用するため、IndexedDB の利用許可に関する通知が表示される場合があります。
 
-### 2.1 新規作成
+2. **作成の開始**: スタート画面の「**+ Create New ER Diagram**」ボタンをクリックします。
 
-ERD Designer で新しい ER 図を作成する手順をご説明します。
+3. **プロジェクト設定**: 表示されたダイアログで以下を設定します。
+   - **Diagram name**: プロジェクト名やシステム名など、識別しやすい名前
+   - **Database**: 対象のデータベース（PostgreSQL / MySQL / MariaDB / MS SQL Server / SQLite / BigQuery / Snowflake）
 
-1. **ツールへのアクセス** :  Webブラウザで[kajitiluna.github.io/erd-designer](https://kajitiluna.github.io/erd-designer)にアクセスします。
+   ![create-dialog](images/2-01b_create-dialog.png)
 
-    ![start page](images/2-01_start.png)
+   > [!IMPORTANT]
+   > データベースの種類は、選択できるデータ型・インデックス種別・スキーマの有無などを決めます。作成後に変更することは想定されていないため、最初に正しく選択してください。
 
-    > [!NOTE]
-    > ERD Designer はブラウザの IndexedDB を使用してドキュメントをローカルに保存するため、IndexedDB の使用許可に関する通知が表示される場合があります。
+   > [!NOTE]
+   > 以降の手順では、図名を `sample-db`、データベースを **PostgreSQL** として説明します。
+   > 選択できるデータ型の名称はデータベースによって異なります。
 
+4. **作成の完了**: 「**Start design ER Diagram.**」ボタンをクリックすると、新しいキャンバスが表示されます。
 
-2. **新規作成の開始** : スタート画面に表示される「**Create New ER Diagram**」ボタンをクリックします。
-
-3. **プロジェクト設定** : 表示されるダイアログで以下の項目を設定します。
-  - **Diagram name** : プロジェクト名やシステム名など、わかりやすい名前を入力します（例 : 「ECサイト_ユーザー管理」）
-  - **Database** : 対象となるデータベース管理システムを選択します（PostgreSQL, MySQL, MS SQL Server）
-
-4. **作成完了** :「**Start design ER Diagram.**」ボタンをクリックすると、新しい ER 図のキャンバスが表示され、設計作業を開始できます。
-
-    <img width="800" height="600" alt="canvas" src="images/2-02_canvas.png" />
-
-
-### 2.2 最初の ER 図作成（5分で完了）
-
-実際にサンプルの ER 図を作成しながら、基本的な操作方法を習得しましょう。ここでは、シンプルなブログシステムのデータベース設計を例に説明します。
-
-**ステップ1 : ユーザーテーブルの作成（1分）**
-
-1. 左操作メニューから「**TABLE**」を選択します。
-2. キャンバス上の空いている場所でクリックします。
-3. テーブル名入力欄に「user」と入力します。
-
-    <img width="800" height="600" alt="add-table" src="images/2-03_add-table.png" />
-
-4. 「**OK**」をクリックして、テーブル作成を確定します。もしくは、テキストフィールドにフォーカスされているときにEnterキーを押下しても構いません。
-
-
-**ステップ2 : ユーザーテーブルのカラム定義（2分）**
-
-1. 左操作メニューから「**SELECT**」を選択します。もしくは、 ESC キー押下でも構いません。
-2. 作成した「user」テーブルをダブルクリックして、テーブル編集ダイアログを開きます。
-3. 「**Add Column**」ボタンをクリックして、以下のカラムを順次追加します。
-
-    ```
-    user_id: データ型 INTEGER, Primary Key, NOT NULL
-    username: データ型 VARCHAR(50), NOT NULL, UNIQUE
-    email: データ型 VARCHAR(255), NOT NULL, UNIQUE
-    password_hash: データ型 TEXT, NOT NULL
-    created_at: データ型 TIMESTAMP, NOT NULL, DEFAULT CURRENT_TIMESTAMP
-    updated_at: データ型 TIMESTAMP, NOT NULL, DEFAULT CURRENT_TIMESTAMP
-    ```
-
-    <img width="800" height="600" alt="add-columns" src="images/2-04_add-columns.png" />
-
-4. 各カラムの設定が完了したら、「**OK**」ボタンをクリックして変更を保存します。
-
-**ステップ3 : 投稿テーブルの作成とリレーション設定（2分）**
-
-1. **関連先テーブルの作成** : 左操作メニューから「**TABLE**」を選択します。
-2. 再度キャンバス上の空いている場所でクリックします。
-3. テーブル名入力欄に「post」と入力します。
-4. post テーブルに以下のカラムを追加します。
-
-    ```
-    post_id: データ型 INTEGER, Primary Key, NOT NULL
-    user_id: データ型 INTEGER, NOT NULL（外部キー用）
-    title: データ型 VARCHAR(200), NOT NULL
-    content: データ型 TEXT
-    published: データ型 BOOLEAN, NOT NULL, DEFAULT FALSE
-    created_at: データ型 TIMESTAMP, DEFAULT CURRENT_TIMESTAMP
-    updated_at: データ型 TIMESTAMP, DEFAULT CURRENT_TIMESTAMP
-    ```
-
-    なお、user_id は user テーブルを作成した際に定義した user_id カラムと同一定義なので、以前定義した内容を流用できます。
-
-    - 「**Add Column**」ボタンをクリックして表示される Edit table column ダイアログにて、「Create new column model.」のテキストの右側に配置されている検索ボタンをクリックします。
-      <img width="800" height="600" alt="click-search" src="images/2-05_click-search.png" />
-    - Search column model ダイアログにて、流用する user_id をクリックして選択後、「**OK**」ボタンをクリックします。
-      <img width="800" height="600" alt="click-search" src="images/2-05_click-search.png" />
-    - Edit table column ダイアログに user_id の内容が反映されています。なお、Primary Key, Not Null, Unique 設定は流用されずテーブルごとに管理されるので、必要に応じて個別に定義してください。
-      <img width="800" height="600" alt="click-search" src="images/2-07_reuse-column.png" />
-
-      > [!NOTE]
-      > 上記で流用したカラムの定義は、流用元と同じ定義を参照しています。つまり post テーブル側で user_id のカラム定義を変更した場合、user テーブルの user_id にも同じ変更内容が反映されます。
-
-5. **リレーションシップの作成** : 左操作メニューから「**RELATION**」を選択します。
-6. user テーブル上にてマウスを押下し、（マウスボタンを押したまま）post テーブルまでドラッグします。もしくは user テーブルをクリック後、post テーブルをクリックするのでも構いません。
-
-    <img width="800" height="600" alt="add-columns" src="images/2-08_add-relation.gif" />
-
-7. リレーション設定ダイアログが表示されるので、「user.user_id」と「post.user_id」の関連付けを確認し、「**OK**」をクリックします。
-
-    <img width="800" height="600" alt="add-columns" src="images/2-09_edit-relation.png" />
-
-
-### 2.3 編集モードの概要
-
-ERD Designer には、異なる目的に応じた5つの編集モードがあります。モードは画面左側のパネルで切り替えることができます。
-
-- **SELECT モード**: テーブルやリレーションの選択、移動、編集に使用します（最も頻繁に使用するモード）
-- **GRAB モード**: キャンバス全体を自由に移動させるモード（パンニング専用）
-- **TABLE モード**: 新しいテーブルを追加するモード。キャンバス上でクリックするとテーブルが作成されます
-- **RELATION モード**: テーブル間のリレーション（外部キー関係）を作成するモード。親テーブルから子テーブルへドラッグして作成します
-- **MEMO モード**: ER図上にメモ（付箋）を配置するモード。設計時の注釈やグルーピングに活用できます
+   ![canvas](images/2-02_canvas.png)
 
 > [!TIP]
-> 作業の流れに応じてモードを切り替えることで、効率的に設計作業を進められます。例えば、複数のテーブルを連続して作成する場合は TABLE モードのままにし、編集や移動を行う場合は SELECT モードに切り替えます。
+> VSCode 拡張では、拡張子 `.erd` の空ファイルを作成して開くと同じダイアログが表示されます。
+> Google Drive App では Google Drive 上で新規 ERD ファイルを作成します。詳しくは
+> [11. 利用形態別ガイド](https://github.com/kajitiluna/erd-designer/wiki/JP%E2%80%9011.-Editions) を参照してください。
 
-### 2.4 基本操作の概要
+## 2.3 最初の ER 図作成（5分で完了）
 
-**キャンバス操作**
+シンプルなブログシステムのデータベース設計を例に、基本操作を体験します。
 
-- **テーブルの移動** : テーブルの任意の場所をクリックしてドラッグすることで、自由に位置を変更できます
-- **ズーム機能** : 画面右下部のズームコントロールにて調整できます
-- **パン（画面移動）** : 右クリックを押しながらドラッグすることで、表示範囲を移動できます
+### ステップ 1: user テーブルの作成（1分）
 
-**テーブル操作の詳細**
+1. 左の編集モードパネルから「**Table**」を選択します。
+2. キャンバスの空いている場所をクリックします。
+3. テーブル名の入力欄に `user` と入力します。
 
-- **テーブルの追加** : Table 作成モード時に、キャンバス上でクリックします
-- **テーブルの選択** : テーブルをクリックすることで選択状態となり、テーブルの右下に操作アイコンが表示されます
-- **テーブルの編集** : テーブルをダブルクリックすることで、テーブル名やカラム定義の編集ダイアログが開きます
-- **テーブルの削除** : 削除対象のテーブルを選択（クリック）してからDeleteキーを押します。関連するリレーションシップも自動的に削除されます
+   ![add-table](images/2-03_add-table.png)
 
-**リレーションシップ操作の詳細**
+4. 「**OK**」をクリックしてテーブル作成を確定します。テキストフィールドにフォーカスがある状態で `Enter` を押しても構いません。
 
-- **リレーションシップの作成** : リレーション作成モード時に、親テーブル（参照される側）から子テーブル（参照する側）に向かってドラッグすることで作成します
-- **リレーションシップの選択** : 関係を表す線をクリックすることで選択状態となり、マウスカーソルの近くに操作アイコンが表示されます
-- **リレーションシップの編集** : 関係を表す線をダブルクリックすることで、カーディナリティや参照整合性の設定を変更できます
-- **リレーションシップの削除** : 関係線を選択してDeleteキーを押すことで削除できます
+### ステップ 2: user テーブルのカラム定義（2分）
 
-### 2.5 SQLスクリプトの生成と出力
+1. 左の編集モードパネルから「**Select**」を選択します（`Esc` キーでも切り替わります）。
+2. 作成した `user` テーブルをダブルクリックして、テーブル編集ダイアログを開きます。
+3. 「**Add Column**」ボタンをクリックして、以下のカラムを順に追加します。
 
-設計した ER 図から実際のデータベースを構築するための SQLス クリプトを生成する方法を説明します。
+   | Physical Name | Column Type | Precision | 制約 |
+   |---|---|---|---|
+   | `user_id` | `integer` | — | Primary Key |
+   | `username` | `varchar (n)` | 50 | Not Null, Unique |
+   | `email` | `varchar (n)` | 255 | Not Null, Unique |
+   | `password_hash` | `text` | — | Not Null |
+   | `created_at` | `timestamp with time zone` | — | Not Null, Default Value = `CURRENT_TIMESTAMP` |
+   | `updated_at` | `timestamp with time zone` | — | Not Null, Default Value = `CURRENT_TIMESTAMP` |
 
-**DDL生成の基本手順**
+   > [!TIP]
+   > `varchar (n)` のように `(n)` が付く型を選ぶと **Precision** 欄が入力できるようになります。
+   > `(n)` の付かない `varchar` は桁数を持たない型なので、Precision 欄は無効のままです。
 
-1. **エクスポート機能へのアクセス** : メニューバーの「**Export**」メニューから「**Export DDL**」を選択します。
+   ![add-columns](images/2-04_add-columns.png)
 
-2. **DDL生成オプションの設定**: 表示されるダイアログで以下のオプションを選択します。
-  - **Tables**: CREATE TABLE 文を含める（通常はON）
-  - **Indexes**: インデックス作成文を含める（パフォーマンス向上のため推奨：ON）
-  - **Foreign Keys**: ALTER TABLE 文による外部キー制約の追加を含める（推奨：ON）
-  - **Comments**: テーブルやカラムのコメント文を含める（ドキュメント化のため推奨：ON）
-  - **Schemas**: スキーマ名を含める（PostgreSQL、MS SQL Server の場合のみ有効）
+   > [!NOTE]
+   > 「Primary Key」にチェックを入れると「Not Null」は自動的に有効となり、変更できなくなります。
 
-3. **ファイル名の設定**: 出力される SQL ファイルの名前を指定できます（例：`database_schema.sql`）
+4. 各カラムを設定したら「**OK**」ボタンをクリックして保存します。
 
-4. **DDL生成の実行**: 「**EXPORT DDL**」ボタンをクリックすると、設定に応じた SQL スクリプトが生成され、ファイルのダウンロードが始まります。
+### ステップ 3: post テーブルの作成とリレーション設定（2分）
+
+1. 再び「**Table**」モードを選択し、キャンバスの空いている場所をクリックします。
+2. テーブル名に `post` と入力します。
+3. post テーブルに以下のカラムを追加します。
+
+   | Physical Name | Column Type | Precision | 制約 |
+   |---|---|---|---|
+   | `post_id` | `integer` | — | Primary Key |
+   | `user_id` | `integer` | — | Not Null（外部キー用・次の手順で再利用します） |
+   | `title` | `varchar (n)` | 200 | Not Null |
+   | `content` | `text` | — | — |
+   | `published` | `boolean` | — | Not Null, Default Value = `FALSE` |
+   | `created_at` | `timestamp with time zone` | — | Default Value = `CURRENT_TIMESTAMP` |
+   | `updated_at` | `timestamp with time zone` | — | Default Value = `CURRENT_TIMESTAMP` |
+
+   `user_id` は user テーブルで定義した `user_id` と同じ定義なので、既存の**カラムモデル**を再利用できます。
+
+   - 「**Add Column**」でダイアログを開き、「Create new column :」の右にある検索アイコンをクリックします。
+     ![click-search](images/2-05_click-search.png)
+   - Search column model ダイアログでキーワードを入力して絞り込み、再利用したい `user_id` を選択して「**OK**」をクリックします。
+     ![select-existed-column](images/2-06_select-existed-column.png)
+   - `user_id` の定義が反映されます。Primary Key / Not Null / Unique はテーブルごとの設定なので再利用されません。必要に応じて個別に指定してください。
+     ![reuse-column](images/2-07_reuse-column.png)
+
+     > [!NOTE]
+     > 再利用したカラムは同じ定義を参照します。post テーブル側で `user_id` の型を変更すると、user テーブルの `user_id` にも同じ変更が反映されます。
+
+4. **リレーションの作成**: 左の編集モードパネルから「**Relation**」を選択します。
+5. user テーブルの上でマウスボタンを押し、押したまま post テーブルまでドラッグします（user テーブルをクリック → post テーブルをクリック、でも作成できます）。
+
+   ![add-relation](images/2-08_add-relation.gif)
+
+6. リレーション設定ダイアログが表示されるので、`user.user_id` と `post.user_id` の対応を確認して「**OK**」をクリックします。
+
+   ![edit-relation](images/2-09_edit-relation.png)
+
+## 2.4 編集モードの概要
+
+ERD Designer には 5 つの編集モードがあり、画面左のパネルで切り替えます。
+
+- **Select**: テーブル・リレーション・メモを選択、移動、編集する既定のモード
+- **Grab**: キャンバス全体をドラッグしてパンするモード
+- **Table**: クリックした位置に新しいテーブルを作成するモード
+- **Relation**: 親テーブルから子テーブルへドラッグしてリレーションを作成するモード
+- **Memo**: クリックした位置にメモ（付箋）を配置するモード
 
 > [!TIP]
-> 生成された DDL ファイルは、`psql`、`mysql`、`sqlcmd` などのコマンドラインツール、またはデータベース管理ツールで実行することで、実際のデータベースを構築できます。
+> どのモードでも `Esc` キーを押すと Select モードに戻ります。テーブルを連続して作る間は Table モードのままにしておくと効率的です。
 
-### 2.6 ERD ファイルの保存と読み込み
+## 2.5 キャンバスの基本操作
 
-設計した ER 図をファイルとして保存し、後で読み込むことができます。バックアップや他の環境への移行に便利です。
+| 操作 | 方法 |
+|---|---|
+| スクロール（パン） | マウスホイール、または右クリック／中クリックでドラッグ |
+| ズーム | `Ctrl` + ホイール（macOS は `Cmd` + ホイール）、または画面右下のスケール選択 |
+| テーブルの移動 | Select モードでテーブルをドラッグ |
+| 複数選択 | 空白部分から矩形ドラッグ、または `Ctrl`（`Cmd`）を押しながらクリック |
+| 要素の編集 | ダブルクリック、または選択後に表示されるツールバーの編集アイコン |
+| 要素の削除 | 選択して `Delete` / `Backspace`、またはツールバーの削除アイコン |
+| 検索 | `Ctrl+F`（`Cmd+F`）、または画面右上の検索アイコン |
 
-**ERD ファイルのエクスポート（保存）**
+キャンバスは無制限に広がるため、テーブルを配置できる範囲に上限はありません。
 
-1. メニューバーの「**Export**」メニューから「**Save to ERD File**」を選択します。
-2. ファイル名を指定して、`.erd` ファイルとしてダウンロードされます。
-3. このファイルには、テーブル定義、リレーション、配置情報など、すべての設計情報が含まれます。
+## 2.6 DDL の生成と出力
 
-**ERD ファイルのインポート（読み込み）**
+1. 画面左パネルの「**Export**」→「**Export DDL**」を選択します。
+2. 生成するオブジェクトを選択します。
+   - **Tables**: `CREATE TABLE` 文（通常は ON）
+   - **Indexes**: `CREATE INDEX` 文（性能面から推奨: ON）
+   - **Foreign Keys**: 外部キー制約を追加する `ALTER TABLE` 文（推奨: ON）
+   - **Schemas**: スキーマ名を含める（スキーマ対応データベースのみ）
+   - **Comments**: テーブル・カラムのコメント。ON にすると **Comment Style** を選べます
+     - **Logical Name**: 論理名のみをコメントにする（既定）
+     - **Logical Name + Description**: 論理名と説明を区切り文字で連結する
+3. **DDL File Name** に出力ファイル名を指定します（例: `database_schema.sql`）。
+4. 「**EXPORT DDL**」ボタンをクリックすると、SQL ファイルがダウンロードされます。
 
-> [!IMPORTANT]
-> ERD ファイルのインポートはオンラインツールのみサポートしています。
+> [!TIP]
+> 生成した DDL は `psql`、`mysql`、`sqlcmd` などのコマンドラインツールや、GUI のデータベース管理ツールでそのまま実行できます。
 
-1. オンラインツール Top 画面にて「**Import from .erd file**」を選択します。
-2. 保存した `.erd` ファイルを選択します。
-3. ER 図が復元され、編集を続行できます。
+## 2.7 画像・定義書の出力
 
-### 2.7 DDLからのインポート（Experimental）
+- **Export** → **Export image as** → **PNG** / **interactive HTML** / **interactive SVG**
+  - **interactive HTML** は、ブラウザで開いてパン・ズーム・Perspective 切り替えができる単一ファイルです。依存ライブラリなしで共有できます。
+- **Export** → **Export specification**: テーブル定義書（Excel または Google スプレッドシート）を出力します。
 
-既存のデータベースから生成された DDL を読み込んで、自動的に ER 図を作成することができます。
+詳細は [9. エクスポート](https://github.com/kajitiluna/erd-designer/wiki/JP%E2%80%909.-Export) を参照してください。
 
-**基本的な使い方**
+## 2.8 ERD ファイルの保存と読み込み
 
-1. メニューバーの「**Import**」メニューから「**Import from DDL**」を選択します。
+**保存（ブラウザ版）**
+
+1. 「**Export**」→「**Save to ERD file**」を選択します。
+2. `.erd` ファイルとしてダウンロードされます。テーブル定義・リレーション・配置情報がすべて含まれます。
+
+**読み込み（ブラウザ版）**
+
+1. スタート画面で「**Import from .erd file**」を選択します。
+2. 保存した `.erd` ファイルを選択すると、ER 図が復元されます。
+
+> [!NOTE]
+> VSCode 拡張と Google Drive App では `.erd` ファイルを直接開いて編集するため、この操作は不要です。
+
+## 2.9 DDL からのインポート（Experimental）
+
+既存のデータベースから生成した DDL を読み込んで、ER 図を自動作成できます。
+
+1. タイトルパネルの設定ボタン（⚙️）→「**Import from DDL**」を選択します。
 2. DDL テキストを貼り付けます。
-3. 必要に応じて「**Comment Separator**」を設定します（カラムコメントから論理名を抽出する場合）。
-4. 「**IMPORT**」ボタンをクリックすると、DDL が解析され、ER 図が生成されます。
+3. 必要に応じて「**Comment separator**」を設定します（カラムコメントから論理名と説明を分離する場合）。
+4. 「**Check DDL**」で解析し、問題がなければ「**Import**」をクリックします。
 
 > [!NOTE]
-> DDL インポート機能は実験的機能（Experimental）です。複雑な DDL 構文や一部の高度な機能には対応していない場合があります。インポート後は、生成された ER 図を確認し、必要に応じて手動で調整してください。
+> DDL インポートは実験的機能です。取り込み後は生成された ER 図を確認し、必要に応じて手動で調整してください。
+> 詳細と制限事項は [10. インポート](https://github.com/kajitiluna/erd-designer/wiki/JP%E2%80%9010.-Import) を参照してください。
 
-**Comment Separator とは**
+---
 
-カラムのコメントに論理名と説明を含めている場合（例：`COMMENT ON COLUMN users.username IS 'ユーザー名 | ログイン時に使用する一意の識別子';`）、セパレータ（この例では `|`）を指定することで、論理名と説明を自動的に分離できます。
+> 次のページ: [3. 画面と基本操作](https://github.com/kajitiluna/erd-designer/wiki/JP%E2%80%903.-Screen-Guide)

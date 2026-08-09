@@ -1,200 +1,206 @@
-# ERD Designer User Manual
+# 2. Quick Start
 
-<!-- https://docs.github.com/ja/get-started/writing-on-github/getting-started-with-writing-and-formatting-on-github/basic-writing-and-formatting-syntax#alerts -->
+> Previous: [1. Introduction](https://github.com/kajitiluna/erd-designer/wiki/EN%E2%80%901.-Introduction) /
+> Next: [3. Screen Guide](https://github.com/kajitiluna/erd-designer/wiki/EN%E2%80%903.-Screen-Guide)
+
+## 2.1 Try the sample first
+
+If you want to see the editor in action before drawing anything, click **Open sample diagram** on the start screen. A ready-made e-commerce schema opens immediately, so you can move tables, edit columns, and export DDL right away.
+
 > [!NOTE]
-> This manual is currently under development and may contain errors or incomplete information.
+> If the sample cannot be loaded, an error message appears. Check your network connection and try again.
 
-#### Manual Table of Contents
+## 2.2 Creating a new diagram
 
-- [1. Introduction](https://github.com/kajitiluna/erd-designer/wiki/EN%E2%80%901.-Introduction)
-- [2. Quick Start Guide](https://github.com/kajitiluna/erd-designer/wiki/EN%E2%80%902.-Quick-Start)
-- [3. Basic Operations and Interface](https://github.com/kajitiluna/erd-designer/wiki/EN%E2%80%903.-Manual)
+1. **Access the tool**: Open [kajitiluna.github.io/erd-designer](https://kajitiluna.github.io/erd-designer) in your browser.
 
+   ![start page](images/2-01_start.png)
 
-## 2. Quick Start Guide
+   > [!NOTE]
+   > ERD Designer uses the browser's IndexedDB to store documents locally, so you may see a notification about allowing IndexedDB usage.
 
-### 2.1 Creating a New Diagram
+2. **Start creating**: Click the **+ Create New ER Diagram** button on the start screen.
 
-This section explains how to create a new ER diagram in ERD Designer.
+3. **Project settings**: Configure the following in the dialog:
+   - **Diagram name**: An easily identifiable name such as a project or system name
+   - **Database**: The target database (PostgreSQL / MySQL / MariaDB / MS SQL Server / SQLite / BigQuery / Snowflake)
 
-1. **Access the Tool**: Open your web browser and access [kajitiluna.github.io/erd-designer](https://kajitiluna.github.io/erd-designer).
+   ![create-dialog](images/2-01b_create-dialog.png)
 
-    ![start page](images/2-01_start.png)
+   > [!IMPORTANT]
+   > The database type determines the available data types, index types, and whether schemas exist.
+   > Changing it later is not supported, so choose correctly up front.
 
-    > [!NOTE]
-    > ERD Designer uses the browser's IndexedDB to save documents locally, so you may see a notification about allowing IndexedDB usage.
+   > [!NOTE]
+   > The rest of this walkthrough uses `sample-db` as the diagram name and **PostgreSQL** as the database.
+   > The names of the available data types differ from one database to another.
 
+4. **Finish**: Click **Start design ER Diagram.** to open a new canvas.
 
-2. **Start Creating**: Click the "**Create New ER Diagram**" button displayed on the start screen.
-
-3. **Project Settings**: Configure the following items in the displayed dialog:
-  - **Diagram name**: Enter an easily identifiable name, such as a project name or system name (e.g., "E-commerce_User_Management")
-  - **Database**: Select the target database management system (PostgreSQL, MySQL, MS SQL Server)
-
-4. **Complete Creation**: Click the "**Start design ER Diagram.**" button to display a new ER diagram canvas and begin design work.
-
-    <img width="800" height="600" alt="canvas" src="images/2-02_canvas.png" />
-
-
-### 2.2 Creating Your First ER Diagram (5 Minutes)
-
-Let's learn the basic operations by actually creating a sample ER diagram. This section uses a simple blog system database design as an example.
-
-**Step 1: Create User Table (1 Minute)**
-
-1. Select "**TABLE**" from the left operation menu.
-2. Click on an empty space on the canvas.
-3. Enter "user" in the table name input field.
-
-    <img width="800" height="600" alt="add-table" src="images/2-03_add-table.png" />
-
-4. Click "**OK**" to confirm table creation. Alternatively, you can press Enter while the text field is focused.
-
-
-**Step 2: Define User Table Columns (2 Minutes)**
-
-1. Select "**SELECT**" from the left operation menu, or press the ESC key.
-2. Double-click the created "user" table to open the table editing dialog.
-3. Click the "**Add Column**" button to add the following columns sequentially:
-
-    ```
-    user_id: Data type INTEGER, Primary Key, NOT NULL
-    username: Data type VARCHAR(50), NOT NULL, UNIQUE
-    email: Data type VARCHAR(255), NOT NULL, UNIQUE
-    password_hash: Data type TEXT, NOT NULL
-    created_at: Data type TIMESTAMP, NOT NULL, DEFAULT CURRENT_TIMESTAMP
-    updated_at: Data type TIMESTAMP, NOT NULL, DEFAULT CURRENT_TIMESTAMP
-    ```
-
-    <img width="800" height="600" alt="add-columns" src="images/2-04_add-columns.png" />
-
-4. After configuring each column, click the "**OK**" button to save the changes.
-
-**Step 3: Create Post Table and Set Relationship (2 Minutes)**
-
-1. **Create Related Table**: Select "**TABLE**" from the left operation menu.
-2. Click on an empty space on the canvas again.
-3. Enter "post" in the table name input field.
-4. Add the following columns to the post table:
-
-    ```
-    post_id: Data type INTEGER, Primary Key, NOT NULL
-    user_id: Data type INTEGER, NOT NULL (for foreign key)
-    title: Data type VARCHAR(200), NOT NULL
-    content: Data type TEXT
-    published: Data type BOOLEAN, NOT NULL, DEFAULT FALSE
-    created_at: Data type TIMESTAMP, DEFAULT CURRENT_TIMESTAMP
-    updated_at: Data type TIMESTAMP, DEFAULT CURRENT_TIMESTAMP
-    ```
-
-    Note that user_id has the same definition as the user_id column defined when creating the user table, so you can reuse the previous definition.
-
-    - Click the "**Add Column**" button to display the Edit table column dialog, then click the search button located to the right of the "Create new column model." text.
-      <img width="800" height="600" alt="click-search" src="images/2-05_click-search.png" />
-    - In the Search column model dialog, click to select the user_id you want to reuse, then click the "**OK**" button.
-      <img width="800" height="600" alt="select-existed-column" src="images/2-06_select-existed-column.png" />
-    - The user_id content is reflected in the Edit table column dialog. Note that Primary Key, Not Null, and Unique settings are not reused and are managed per table, so define them individually as needed.
-      <img width="800" height="600" alt="reuse-column" src="images/2-07_reuse-column.png" />
-
-      > [!NOTE]
-      > The reused column definition references the same definition as the source. In other words, if you change the user_id column definition on the post table side, the same changes will be reflected in the user_id of the user table.
-
-5. **Create Relationship**: Select "**RELATION**" from the left operation menu.
-6. Press the mouse button on the user table and drag (while holding the mouse button) to the post table. Alternatively, click the user table and then click the post table.
-
-    <img width="800" height="600" alt="add-relation" src="images/2-08_add-relation.gif" />
-
-7. The relation settings dialog will appear, so confirm the association between "user.user_id" and "post.user_id" and click "**OK**".
-
-    <img width="800" height="600" alt="edit-relation" src="images/2-09_edit-relation.png" />
-
-
-### 2.3 Overview of Edit Modes
-
-ERD Designer has five edit modes for different purposes. You can switch modes using the panel on the left side of the screen.
-
-- **SELECT Mode**: Used to select, move, and edit tables and relations (the most frequently used mode)
-- **GRAB Mode**: Mode for freely moving the entire canvas (panning only)
-- **TABLE Mode**: Mode for adding new tables. Clicking on the canvas creates a table
-- **RELATION Mode**: Mode for creating relations (foreign key relationships) between tables. Create by dragging from parent table to child table
-- **MEMO Mode**: Mode for placing memos (sticky notes) on the ER diagram. Useful for design annotations and grouping
+   ![canvas](images/2-02_canvas.png)
 
 > [!TIP]
-> You can work efficiently by switching modes according to your workflow. For example, when creating multiple tables consecutively, stay in TABLE mode, and switch to SELECT mode when editing or moving.
+> In the VSCode extension, create an empty file with the `.erd` extension and open it to get the same dialog.
+> In the Google Drive app, create a new ERD file from Google Drive. See
+> [11. Editions](https://github.com/kajitiluna/erd-designer/wiki/EN%E2%80%9011.-Editions) for details.
 
-### 2.4 Basic Operations Overview
+## 2.3 Your first ER diagram (5 minutes)
 
-**Canvas Operations**
+We'll use a simple blog system as the example.
 
-- **Moving Tables**: Click and drag anywhere on a table to freely change its position
-- **Zoom Function**: Adjust using the zoom controls at the bottom right of the screen
-- **Pan (Screen Movement)**: Press and hold right-click while dragging to move the viewing area
+### Step 1: Create the user table (1 minute)
 
-**Detailed Table Operations**
+1. Select **Table** from the edit mode panel on the left.
+2. Click an empty spot on the canvas.
+3. Enter `user` in the table name field.
 
-- **Adding Tables**: Click on the canvas while in Table creation mode
-- **Selecting Tables**: Click on a table to select it, displaying operation icons at the bottom right of the table
-- **Editing Tables**: Double-click on a table to open the editing dialog for table name and column definitions
-- **Deleting Tables**: Select the table to delete (click) and then press the Delete key. Related relationships are automatically deleted
+   ![add-table](images/2-03_add-table.png)
 
-**Detailed Relationship Operations**
+4. Click **OK** to confirm. You can also press `Enter` while a text field has focus.
 
-- **Creating Relationships**: In relation creation mode, drag from the parent table (referenced side) to the child table (referencing side) to create
-- **Selecting Relationships**: Click on the line representing the relationship to select it, displaying operation icons near the mouse cursor
-- **Editing Relationships**: Double-click on the relationship line to change cardinality and referential integrity settings
-- **Deleting Relationships**: Select the relationship line and press the Delete key to delete it
+### Step 2: Define the user table columns (2 minutes)
 
-### 2.5 Generating and Exporting SQL Scripts
+1. Select **Select** from the edit mode panel (or press `Esc`).
+2. Double-click the `user` table to open the table edit dialog.
+3. Click **Add Column** and add the following columns in order:
 
-This section explains how to generate SQL scripts for building actual databases from designed ER diagrams.
+   | Physical Name | Column Type | Precision | Constraints |
+   |---|---|---|---|
+   | `user_id` | `integer` | — | Primary Key |
+   | `username` | `varchar (n)` | 50 | Not Null, Unique |
+   | `email` | `varchar (n)` | 255 | Not Null, Unique |
+   | `password_hash` | `text` | — | Not Null |
+   | `created_at` | `timestamp with time zone` | — | Not Null, Default Value = `CURRENT_TIMESTAMP` |
+   | `updated_at` | `timestamp with time zone` | — | Not Null, Default Value = `CURRENT_TIMESTAMP` |
 
-**Basic DDL Generation Procedure**
+   > [!TIP]
+   > Picking a type whose name ends in `(n)` — such as `varchar (n)` — enables the **Precision** field.
+   > Plain `varchar` carries no length, so its Precision field stays disabled.
 
-1. **Access Export Function**: Select "**Export DDL**" from the "**Export**" menu in the menu bar.
+   ![add-columns](images/2-04_add-columns.png)
 
-2. **Configure DDL Generation Options**: Select the following options in the displayed dialog:
-  - **Tables**: Include CREATE TABLE statements (usually ON)
-  - **Indexes**: Include index creation statements (recommended for performance improvement: ON)
-  - **Foreign Keys**: Include ALTER TABLE statements to add foreign key constraints (recommended: ON)
-  - **Comments**: Include comment statements for tables and columns (recommended for documentation: ON)
-  - **Schemas**: Include schema names (valid only for PostgreSQL and MS SQL Server)
+   > [!NOTE]
+   > Checking "Primary Key" turns "Not Null" on automatically and locks it.
 
-3. **Set File Name**: Specify the name of the SQL file to be output (e.g., `database_schema.sql`)
+4. Click **OK** after configuring each column.
 
-4. **Execute DDL Generation**: Click the "**EXPORT DDL**" button to generate SQL scripts according to the settings, and file download will begin.
+### Step 3: Create the post table and a relationship (2 minutes)
+
+1. Select **Table** again and click an empty spot on the canvas.
+2. Enter `post` as the table name.
+3. Add the following columns:
+
+   | Physical Name | Column Type | Precision | Constraints |
+   |---|---|---|---|
+   | `post_id` | `integer` | — | Primary Key |
+   | `user_id` | `integer` | — | Not Null (the foreign key — reused in the next step) |
+   | `title` | `varchar (n)` | 200 | Not Null |
+   | `content` | `text` | — | — |
+   | `published` | `boolean` | — | Not Null, Default Value = `FALSE` |
+   | `created_at` | `timestamp with time zone` | — | Default Value = `CURRENT_TIMESTAMP` |
+   | `updated_at` | `timestamp with time zone` | — | Default Value = `CURRENT_TIMESTAMP` |
+
+   `user_id` has the same definition as the `user_id` you defined on the user table, so you can reuse the existing **column model**.
+
+   - Click **Add Column** to open the dialog, then click the search icon to the right of "Create new column :".
+     ![click-search](images/2-05_click-search.png)
+   - In the "Search column model" dialog, type a keyword to filter, select the `user_id` you want to reuse, and click **OK**.
+     ![select-existed-column](images/2-06_select-existed-column.png)
+   - The `user_id` definition is applied. Primary Key, Not Null, and Unique are managed per table and are not reused — set them individually as needed.
+     ![reuse-column](images/2-07_reuse-column.png)
+
+     > [!NOTE]
+     > A reused column references the same definition. If you change the `user_id` type on the post table, the same change applies to `user_id` on the user table.
+
+4. **Create the relationship**: Select **Relation** from the edit mode panel.
+5. Press the mouse button on the user table and drag to the post table (clicking user and then post also works).
+
+   ![add-relation](images/2-08_add-relation.gif)
+
+6. In the relation dialog, confirm that `user.user_id` maps to `post.user_id` and click **OK**.
+
+   ![edit-relation](images/2-09_edit-relation.png)
+
+## 2.4 Edit modes at a glance
+
+ERD Designer has five edit modes, switched from the panel on the left.
+
+- **Select**: The default mode for selecting, moving, and editing tables, relations, and memos
+- **Grab**: Pan the whole canvas by dragging
+- **Table**: Click on the canvas to create a new table
+- **Relation**: Drag from the parent table to the child table to create a relation
+- **Memo**: Click on the canvas to place a memo (sticky note)
 
 > [!TIP]
-> Generated DDL files can be executed with command-line tools such as `psql`, `mysql`, `sqlcmd`, or database management tools to build actual databases.
+> `Esc` returns to Select mode from any mode. Staying in Table mode is efficient while creating several tables in a row.
 
-### 2.6 Saving and Loading ERD Files
+## 2.5 Basic canvas operations
 
-You can save designed ER diagrams as files and load them later. This is convenient for backup or migration to other environments.
+| Action | How |
+|---|---|
+| Scroll (pan) | Mouse wheel, or right-click / middle-click drag |
+| Zoom | `Ctrl` + wheel (`Cmd` + wheel on macOS), or the scale selector at the bottom right |
+| Move a table | Drag it in Select mode |
+| Multi-select | Rubber-band drag from empty space, or `Ctrl` (`Cmd`) + click |
+| Edit an element | Double-click, or the edit icon on the toolbar that appears when selected |
+| Delete an element | Select and press `Delete` / `Backspace`, or use the delete icon |
+| Search | `Ctrl+F` (`Cmd+F`), or the search icon at the top right |
 
-**Exporting (Saving) ERD Files**
+The canvas is boundless, so there is no limit to where tables can be placed.
 
-1. Select "**Save to ERD File**" from the "**Export**" menu in the menu bar.
-2. Specify a file name, and it will be downloaded as an `.erd` file.
-3. This file contains all design information including table definitions, relations, and placement information.
+## 2.6 Generating and exporting DDL
 
-**Importing (Loading) ERD Files**
+1. Select **Export** → **Export DDL** from the panel on the left.
+2. Choose what to generate:
+   - **Tables**: `CREATE TABLE` statements (usually ON)
+   - **Indexes**: `CREATE INDEX` statements (recommended: ON)
+   - **Foreign Keys**: `ALTER TABLE` statements adding foreign key constraints (recommended: ON)
+   - **Schemas**: Include schema names (schema-capable databases only)
+   - **Comments**: Table and column comments. When ON, you can also pick a **Comment Style**
+     - **Logical Name**: Use the logical name only (default)
+     - **Logical Name + Description**: Join the logical name and the description with a separator
+3. Set the output file name in **DDL File Name** (e.g. `database_schema.sql`).
+4. Click **EXPORT DDL** to download the SQL file.
 
-> [!IMPORTANT]
-> ERD file import is only supported in the online tool.
+> [!TIP]
+> The generated DDL can be executed with command-line tools such as `psql`, `mysql`, or `sqlcmd`, or with a GUI database tool.
 
-1. On the online tool top screen, select "**Import from .erd file**".
-2. Select the saved `.erd` file.
-3. The ER diagram will be restored, and you can continue editing.
+## 2.7 Exporting images and specifications
 
-### 2.7 Importing from DDL (Experimental)
+- **Export** → **Export image as** → **PNG** / **interactive HTML** / **interactive SVG**
+  - **interactive HTML** is a single file you can open in a browser to pan, zoom, and switch perspectives, with no dependencies.
+- **Export** → **Export specification**: Produces a table specification document (Excel or Google Spreadsheet).
 
-You can import DDL generated from existing databases to automatically create ER diagrams.
+See [9. Export](https://github.com/kajitiluna/erd-designer/wiki/EN%E2%80%909.-Export) for details.
 
-**Basic Usage**
+## 2.8 Saving and loading ERD files
 
-1. Select "**Import from DDL**" from the "**Import**" menu in the menu bar.
+**Saving (browser edition)**
+
+1. Select **Export** → **Save to ERD file**.
+2. The `.erd` file is downloaded. It contains all table definitions, relations, and layout information.
+
+**Loading (browser edition)**
+
+1. Select **Import from .erd file** on the start screen.
+2. Choose the saved `.erd` file to restore the diagram.
+
+> [!NOTE]
+> The VSCode extension and the Google Drive app open and edit `.erd` files directly, so these steps are not needed there.
+
+## 2.9 Importing from DDL (Experimental)
+
+You can import DDL generated from an existing database to create an ER diagram automatically.
+
+1. Select the settings button (⚙️) in the title panel → **Import from DDL**.
 2. Paste the DDL text.
-3. Set "**Comment Separator**" if needed (when extracting logical names from column comments).
-4. Click the "**IMPORT**" button to parse the DDL and generate an ER diagram.
+3. Set **Comment separator** if needed (to split logical names and descriptions out of column comments).
+4. Click **Check DDL** to parse, then **Import** if there are no problems.
 
 > [!NOTE]
-> The DDL import feature is experimental. It may not support complex DDL syntax or some advanced features. After importing, check the generated ER diagram and manually adjust as necessary.
+> DDL import is experimental. Review the generated diagram afterwards and adjust manually as needed.
+> See [10. Import](https://github.com/kajitiluna/erd-designer/wiki/EN%E2%80%9010.-Import) for details and limitations.
+
+---
+
+> Next: [3. Screen Guide](https://github.com/kajitiluna/erd-designer/wiki/EN%E2%80%903.-Screen-Guide)
