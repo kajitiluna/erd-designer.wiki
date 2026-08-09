@@ -7,9 +7,6 @@
 
 If you want to see the editor in action before drawing anything, click **Open sample diagram** on the start screen. A ready-made e-commerce schema opens immediately, so you can move tables, edit columns, and export DDL right away.
 
-> [!NOTE]
-> If the sample cannot be loaded, an error message appears. Check your network connection and try again.
-
 ## 2.2 Creating a new diagram
 
 1. **Access the tool**: Open [kajitiluna.github.io/erd-designer](https://kajitiluna.github.io/erd-designer) in your browser.

@@ -1,6 +1,6 @@
 # ERD Designer Wiki
 
-🇬🇧 [[English version here|Home]]
+[[English version here|Home]]
 
 **ERD Designer** は、データベースのER図をブラウザ・VSCode・Google Drive 上で設計できるオープンソースのツールです。
 [ERMaster](https://ermaster.sourceforge.net/index.html) にインスピレーションを得ています。
@@ -25,9 +25,6 @@
 | ブラウザ / VSCode / Drive の違いを知る | [[11. 利用形態別ガイド|JP‐11.-Editions]] |
 | AI エージェントに編集させる | [[12. AI エージェント連携|JP‐12.-AI-Agent-Integration]] |
 | 困ったときに | [[13. FAQ|JP‐13.-FAQ]] |
-
-> [!TIP]
-> ページ内の語句を探すときは、GitHub Wiki 右上の検索、またはブラウザの検索（Ctrl+F / Cmd+F）が使えます。
 
 ## 対応データベース
 

@@ -32,7 +32,7 @@
 
 | メニュー | 内容 |
 |---|---|
-| **Display Style** ▸ | 表示スタイルのサブメニュー（[3.5](#35-display-style表示スタイル) 参照） |
+| **Display Style** | 表示スタイルのサブメニュー（[3.5](#35-display-style表示スタイル) 参照） |
 | **Sync Google Drive** | 外部からのファイル変更を取り込む（Google Drive App のみ・既定は OFF） |
 | **Perspective** | Perspective 管理画面を開く |
 | **Column Group** | Column Group 管理画面を開く |
@@ -130,7 +130,7 @@ Perspective 選択中のみ有効になるスイッチです。ON にすると�
 
 > [!TIP]
 > カラムを隠しているときでも、テーブルを選択してマウスを乗せると、全カラムの一覧がポップアップで表示されます。
-> テーブルをドラッグしている間と、「All Columns」設定時には表示されません。
+> 「All Columns」設定時には表示されません。
 
 ### Show Relation Names
 リレーション名をキャンバス上のラベルとして表示します。ON にすると、ラベルはドラッグで移動でき、色・フォントサイズ・太字・斜体・打ち消し線を変更できます。

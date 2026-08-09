@@ -27,9 +27,6 @@ Inspired by [ERMaster](https://ermaster.sourceforge.net/index.html).
 | Let a coding agent edit the diagram | [[12. AI Agent Integration|EN‐12.-AI-Agent-Integration]] |
 | Troubleshoot | [[13. FAQ|EN‐13.-FAQ]] |
 
-> [!TIP]
-> Use the wiki search box at the top right, or your browser's find (Ctrl+F / Cmd+F), to search within a page.
-
 ## Supported databases
 
 PostgreSQL / MySQL / MariaDB / MS SQL Server / SQLite / BigQuery / Snowflake

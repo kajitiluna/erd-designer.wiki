@@ -45,7 +45,7 @@ Place tables with the mouse and create relationships by drag and drop. The canva
 See [[12. AI Agent Integration|EN‐12.-AI-Agent-Integration]] for details.
 
 > [!NOTE]
-> The agent plugin and the MCP server are experimental. Their tool surface may change between releases. The visual editing features are stable.
+> The agent plugin and the MCP server are experimental. Their tool surface may change between releases.
 
 ### DDL import (Experimental)
 
@@ -69,9 +69,6 @@ ERD Designer is available in three forms. They differ in where the design is sto
 | MCP Server | — | Supported | — |
 
 See [[11. Editions|EN‐11.-Editions]] for the details and limitations of each.
-
-> [!IMPORTANT]
-> In every edition, multiple users cannot edit the same file simultaneously.
 
 ## 1.4 Where your data lives
 

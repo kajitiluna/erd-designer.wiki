@@ -32,7 +32,7 @@ Located at the top left. It contains:
 
 | Menu | Contents |
 |---|---|
-| **Display Style** ▸ | Display style submenu (see [3.5](#35-display-style)) |
+| **Display Style** | Display style submenu (see [3.5](#35-display-style)) |
 | **Sync Google Drive** | Pull in file changes made outside the app (Google Drive app only, OFF by default) |
 | **Perspective** | Opens the Perspective management screen |
 | **Column Group** | Opens the Column Group management screen |
@@ -130,7 +130,7 @@ This setting applies to the canvas, SVG export, and the canvas search panel.
 
 > [!TIP]
 > Even while columns are hidden, selecting a table and hovering over it shows the full column list in a popup.
-> It does not appear while you drag the table, or when "Show Columns" is set to "All Columns".
+> It does not appear when "Show Columns" is set to "All Columns".
 
 ### Show Relation Names
 Draws relation names as labels on the canvas. When ON, labels can be dragged to reposition, and their color, font size, bold, italic, and strikethrough can be changed.
