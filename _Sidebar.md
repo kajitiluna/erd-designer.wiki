@@ -2,6 +2,7 @@
 
 **日本語**
 
+0. [ホーム](https://github.com/kajitiluna/erd-designer/wiki/JP%E2%80%900.-Home)
 1. [はじめに](https://github.com/kajitiluna/erd-designer/wiki/JP%E2%80%901.-Introduction)
 1. [クイックスタート](https://github.com/kajitiluna/erd-designer/wiki/JP%E2%80%902.-Quick-Start)
 1. [画面と基本操作](https://github.com/kajitiluna/erd-designer/wiki/JP%E2%80%903.-Screen-Guide)
