@@ -1,5 +1,21 @@
 ### [[ERD Designer Wiki|Home]]
 
+**English**
+
+1. [[Introduction|EN‐1.-Introduction]]
+1. [[Quick Start|EN‐2.-Quick-Start]]
+1. [[Screen Guide|EN‐3.-Screen-Guide]]
+1. [[Tables and Columns|EN‐4.-Tables-and-Columns]]
+1. [[Constraints and Indexes|EN‐5.-Constraints-and-Indexes]]
+1. [[Relationships|EN‐6.-Relationships]]
+1. [[Column Share and Group|EN‐7.-Column-Share-and-Group]]
+1. [[Organizing the Diagram|EN‐8.-Organizing-Diagram]]
+1. [[Export|EN‐9.-Export]]
+1. [[Import|EN‐10.-Import]]
+1. [[Editions|EN‐11.-Editions]]
+1. [[AI Agent Integration|EN‐12.-AI-Agent-Integration]]
+1. [[FAQ / Troubleshooting|EN‐13.-FAQ]]
+
 **日本語**
 
 0. [[ホーム|JP‐0.-Home]]
@@ -16,22 +32,6 @@
 1. [[利用形態別ガイド|JP‐11.-Editions]]
 1. [[AI エージェント連携|JP‐12.-AI-Agent-Integration]]
 1. [[FAQ・トラブルシューティング|JP‐13.-FAQ]]
-
-**English**
-
-1. [[Introduction|EN‐1.-Introduction]]
-1. [[Quick Start|EN‐2.-Quick-Start]]
-1. [[Screen Guide|EN‐3.-Screen-Guide]]
-1. [[Tables and Columns|EN‐4.-Tables-and-Columns]]
-1. [[Constraints and Indexes|EN‐5.-Constraints-and-Indexes]]
-1. [[Relationships|EN‐6.-Relationships]]
-1. [[Column Share and Group|EN‐7.-Column-Share-and-Group]]
-1. [[Organizing the Diagram|EN‐8.-Organizing-Diagram]]
-1. [[Export|EN‐9.-Export]]
-1. [[Import|EN‐10.-Import]]
-1. [[Editions|EN‐11.-Editions]]
-1. [[AI Agent Integration|EN‐12.-AI-Agent-Integration]]
-1. [[FAQ / Troubleshooting|EN‐13.-FAQ]]
 
 ---
 
