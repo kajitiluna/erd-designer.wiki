@@ -1,7 +1,7 @@
 # 8. 図の整理（Memo / Perspective / Schema）
 
-> 前: [7. カラムの共有と再利用](https://github.com/kajitiluna/erd-designer/wiki/JP%E2%80%907.-Column-Share-and-Group) ／
-> 次: [9. エクスポート](https://github.com/kajitiluna/erd-designer/wiki/JP%E2%80%909.-Export)
+> 前: [[7. カラムの共有と再利用|JP‐7.-Column-Share-and-Group]] ／
+> 次: [[9. エクスポート|JP‐9.-Export]]
 
 ---
 
@@ -283,4 +283,4 @@ CREATE TABLE user_management.users (
 
 ---
 
-> 次のページ: [9. エクスポート](https://github.com/kajitiluna/erd-designer/wiki/JP%E2%80%909.-Export)
+> 次のページ: [[9. エクスポート|JP‐9.-Export]]

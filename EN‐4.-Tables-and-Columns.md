@@ -1,7 +1,7 @@
 # 4. Tables and Columns
 
-> Previous: [3. Screen Guide](https://github.com/kajitiluna/erd-designer/wiki/EN%E2%80%903.-Screen-Guide) /
-> Next: [5. Constraints and Indexes](https://github.com/kajitiluna/erd-designer/wiki/EN%E2%80%905.-Constraints-and-Indexes)
+> Previous: [[3. Screen Guide|EN‐3.-Screen-Guide]] /
+> Next: [[5. Constraints and Indexes|EN‐5.-Constraints-and-Indexes]]
 
 ## 4.1 Creating and placing tables
 
@@ -51,7 +51,7 @@ On PostgreSQL / MS SQL Server / BigQuery / Snowflake you can assign a schema (a 
 
 > [!IMPORTANT]
 > A schema must be created before it can be assigned. If none exists, the schema field does not appear in the table edit dialog.
-> See "Schema management" in [8. Organizing the Diagram](https://github.com/kajitiluna/erd-designer/wiki/EN%E2%80%908.-Organizing-Diagram).
+> See "Schema management" in [[8. Organizing the Diagram|EN‐8.-Organizing-Diagram]].
 
 > [!NOTE]
 > MySQL and MariaDB treat schemas and databases as synonyms, so ERD Designer does not offer a schema setting for them. The same applies to SQLite.
@@ -144,7 +144,7 @@ The list of available types changes with the database chosen when the diagram wa
 
 > [!IMPORTANT]
 > Columns used by a relation cannot have their data type changed, to preserve referential integrity.
-> See [7. Column Share and Group](https://github.com/kajitiluna/erd-designer/wiki/EN%E2%80%907.-Column-Share-and-Group) for details.
+> See [[7. Column Share and Group|EN‐7.-Column-Share-and-Group]] for details.
 
 ## 4.7 Constraints and default values
 
@@ -167,7 +167,7 @@ Per-table constraints are set at the top of the column edit dialog.
 **About foreign keys**
 
 Foreign keys are created by drawing a relation, not from the column edit dialog. See
-[6. Relationships](https://github.com/kajitiluna/erd-designer/wiki/EN%E2%80%906.-Relationships).
+[[6. Relationships|EN‐6.-Relationships]].
 
 ### Check tab (column-level CHECK constraint)
 
@@ -201,8 +201,8 @@ When BigQuery is selected, a column can be defined as a `STRUCT` type with neste
 - Canvas search (`Ctrl+F`) can find individual nested fields
 
 STRUCT definitions can be reused as shared models just like ordinary columns. See
-[7. Column Share and Group](https://github.com/kajitiluna/erd-designer/wiki/EN%E2%80%907.-Column-Share-and-Group).
+[[7. Column Share and Group|EN‐7.-Column-Share-and-Group]].
 
 ---
 
-> Next: [5. Constraints and Indexes](https://github.com/kajitiluna/erd-designer/wiki/EN%E2%80%905.-Constraints-and-Indexes)
+> Next: [[5. Constraints and Indexes|EN‐5.-Constraints-and-Indexes]]

@@ -1,6 +1,6 @@
 # 1. はじめに
 
-> 次のページ: [2. クイックスタート](https://github.com/kajitiluna/erd-designer/wiki/JP%E2%80%902.-Quick-Start)
+> 次のページ: [[2. クイックスタート|JP‐2.-Quick-Start]]
 
 ## 1.1 ERD Designer とは
 
@@ -42,7 +42,7 @@ Eclipse 用の ER モデリングツールとして広く使用されていた [
 - **Agent plugin（CLI + skill）**: Claude Code や GitHub Copilot CLI から `.erd` ファイルを直接編集できます。アプリや MCP サーバーの起動は不要です。
 - **MCP サーバー**: VSCode 拡張に組み込まれた [Model Context Protocol](https://modelcontextprotocol.io/) サーバー経由で、開いている ER 図を AI アシスタントが読み書きできます。
 
-詳細は [12. AI エージェント連携](https://github.com/kajitiluna/erd-designer/wiki/JP%E2%80%9012.-AI-Agent-Integration) を参照してください。
+詳細は [[12. AI エージェント連携|JP‐12.-AI-Agent-Integration]] を参照してください。
 
 > [!NOTE]
 > Agent plugin と MCP サーバーは実験的機能（Experimental）です。ツールの仕様はリリース間で変更される可能性があります。画面上の編集機能は安定版です。
@@ -69,7 +69,7 @@ ERD Designer は 3 つの形態で利用できます。設計データの保存�
 | MCP サーバー | — | 対応 | — |
 
 各エディションの詳しい使い方・制約は
-[11. 利用形態別ガイド](https://github.com/kajitiluna/erd-designer/wiki/JP%E2%80%9011.-Editions) を参照してください。
+[[11. 利用形態別ガイド|JP‐11.-Editions]] を参照してください。
 
 > [!IMPORTANT]
 > どのエディションでも、複数のユーザーが同時に同じファイルを編集することはできません。
@@ -108,7 +108,7 @@ DDL エクスポート／インポートは以下のデータベースに対応�
 - **NULLS FIRST / LAST の指定**: PostgreSQL
 
 各データベース固有の DDL 出力の詳細は
-[9. エクスポート](https://github.com/kajitiluna/erd-designer/wiki/JP%E2%80%909.-Export) を参照してください。
+[[9. エクスポート|JP‐9.-Export]] を参照してください。
 
 > [!TIP]
 > Amazon Aurora、CockroachDB、TiDB のような PostgreSQL / MySQL 互換データベースは、対応する方言を選ぶことで概ねモデリングできます。
@@ -126,4 +126,4 @@ DDL エクスポート／インポートは以下のデータベースに対応�
 
 ---
 
-> 次のページ: [2. クイックスタート](https://github.com/kajitiluna/erd-designer/wiki/JP%E2%80%902.-Quick-Start)
+> 次のページ: [[2. クイックスタート|JP‐2.-Quick-Start]]

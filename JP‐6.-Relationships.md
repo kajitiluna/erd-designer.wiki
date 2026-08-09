@@ -1,7 +1,7 @@
 # 6. リレーションシップ
 
-> 前: [5. 制約とインデックス](https://github.com/kajitiluna/erd-designer/wiki/JP%E2%80%905.-Constraints-and-Indexes) ／
-> 次: [7. カラムの共有と再利用](https://github.com/kajitiluna/erd-designer/wiki/JP%E2%80%907.-Column-Share-and-Group)
+> 前: [[5. 制約とインデックス|JP‐5.-Constraints-and-Indexes]] ／
+> 次: [[7. カラムの共有と再利用|JP‐7.-Column-Share-and-Group]]
 
 ERD Designer では、外部キーはリレーションを引くことで設定します。カラム編集ダイアログに外部キーのチェックボックスはありません。
 
@@ -119,7 +119,7 @@ ERD Designer で多対多を直接引くことはできません。中間テー�
 - カラムモデルを別のものへ切り替える場合、参照先カラムと互換性のある型のモデルのみ選択できます
 - 精度・スケール・unsigned 属性も一致している必要があります
 
-詳しくは [7. カラムの共有と再利用](https://github.com/kajitiluna/erd-designer/wiki/JP%E2%80%907.-Column-Share-and-Group) を参照してください。
+詳しくは [[7. カラムの共有と再利用|JP‐7.-Column-Share-and-Group]] を参照してください。
 
 ## 6.8 DDL への反映
 
@@ -130,4 +130,4 @@ DDL エクスポートで「**Foreign Keys**」を有効にすると、`ALTER TA
 
 ---
 
-> 次のページ: [7. カラムの共有と再利用](https://github.com/kajitiluna/erd-designer/wiki/JP%E2%80%907.-Column-Share-and-Group)
+> 次のページ: [[7. カラムの共有と再利用|JP‐7.-Column-Share-and-Group]]

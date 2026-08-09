@@ -1,7 +1,7 @@
 # 3. Screen Guide
 
-> Previous: [2. Quick Start](https://github.com/kajitiluna/erd-designer/wiki/EN%E2%80%902.-Quick-Start) /
-> Next: [4. Tables and Columns](https://github.com/kajitiluna/erd-designer/wiki/EN%E2%80%904.-Tables-and-Columns)
+> Previous: [[2. Quick Start|EN‐2.-Quick-Start]] /
+> Next: [[4. Tables and Columns|EN‐4.-Tables-and-Columns]]
 
 This page is a reference for the panels and menus on screen. Use it to find where something lives.
 
@@ -188,4 +188,4 @@ Choose a zoom level from the scale panel at the bottom right. Zooming with `Ctrl
 
 ---
 
-> Next: [4. Tables and Columns](https://github.com/kajitiluna/erd-designer/wiki/EN%E2%80%904.-Tables-and-Columns)
+> Next: [[4. Tables and Columns|EN‐4.-Tables-and-Columns]]

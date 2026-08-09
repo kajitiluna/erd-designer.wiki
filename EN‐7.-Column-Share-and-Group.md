@@ -1,7 +1,7 @@
 # 7. Column Share and Group
 
-> Previous: [6. Relationships](https://github.com/kajitiluna/erd-designer/wiki/EN%E2%80%906.-Relationships) /
-> Next: [8. Organizing the Diagram](https://github.com/kajitiluna/erd-designer/wiki/EN%E2%80%908.-Organizing-Diagram)
+> Previous: [[6. Relationships|EN‐6.-Relationships]] /
+> Next: [[8. Organizing the Diagram|EN‐8.-Organizing-Diagram]]
 
 ERD Designer has two mechanisms for keeping column definitions consistent across a schema.
 
@@ -288,4 +288,4 @@ GroupName: Validity Period
 
 ---
 
-> Next: [8. Organizing the Diagram](https://github.com/kajitiluna/erd-designer/wiki/EN%E2%80%908.-Organizing-Diagram)
+> Next: [[8. Organizing the Diagram|EN‐8.-Organizing-Diagram]]

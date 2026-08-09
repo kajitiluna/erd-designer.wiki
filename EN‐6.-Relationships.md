@@ -1,7 +1,7 @@
 # 6. Relationships
 
-> Previous: [5. Constraints and Indexes](https://github.com/kajitiluna/erd-designer/wiki/EN%E2%80%905.-Constraints-and-Indexes) /
-> Next: [7. Column Share and Group](https://github.com/kajitiluna/erd-designer/wiki/EN%E2%80%907.-Column-Share-and-Group)
+> Previous: [[5. Constraints and Indexes|EN‐5.-Constraints-and-Indexes]] /
+> Next: [[7. Column Share and Group|EN‐7.-Column-Share-and-Group]]
 
 In ERD Designer, foreign keys are created by drawing a relation. There is no foreign key checkbox in the column edit dialog.
 
@@ -119,7 +119,7 @@ Columns joined by a foreign key reference the same column model as the parent co
 - When switching column models, only models with a type compatible with the referenced column can be selected
 - Precision, scale, and the unsigned attribute must also match
 
-See [7. Column Share and Group](https://github.com/kajitiluna/erd-designer/wiki/EN%E2%80%907.-Column-Share-and-Group) for details.
+See [[7. Column Share and Group|EN‐7.-Column-Share-and-Group]] for details.
 
 ## 6.8 DDL output
 
@@ -130,4 +130,4 @@ Enabling **Foreign Keys** on DDL export generates `ALTER TABLE ... ADD CONSTRAIN
 
 ---
 
-> Next: [7. Column Share and Group](https://github.com/kajitiluna/erd-designer/wiki/EN%E2%80%907.-Column-Share-and-Group)
+> Next: [[7. Column Share and Group|EN‐7.-Column-Share-and-Group]]

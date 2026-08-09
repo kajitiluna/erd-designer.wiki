@@ -1,7 +1,7 @@
 # 2. Quick Start
 
-> Previous: [1. Introduction](https://github.com/kajitiluna/erd-designer/wiki/EN%E2%80%901.-Introduction) /
-> Next: [3. Screen Guide](https://github.com/kajitiluna/erd-designer/wiki/EN%E2%80%903.-Screen-Guide)
+> Previous: [[1. Introduction|EN‐1.-Introduction]] /
+> Next: [[3. Screen Guide|EN‐3.-Screen-Guide]]
 
 ## 2.1 Try the sample first
 
@@ -42,7 +42,7 @@ If you want to see the editor in action before drawing anything, click **Open sa
 > [!TIP]
 > In the VSCode extension, create an empty file with the `.erd` extension and open it to get the same dialog.
 > In the Google Drive app, create a new ERD file from Google Drive. See
-> [11. Editions](https://github.com/kajitiluna/erd-designer/wiki/EN%E2%80%9011.-Editions) for details.
+> [[11. Editions|EN‐11.-Editions]] for details.
 
 ## 2.3 Your first ER diagram (5 minutes)
 
@@ -171,7 +171,7 @@ The canvas is boundless, so there is no limit to where tables can be placed.
   - **interactive HTML** is a single file you can open in a browser to pan, zoom, and switch perspectives, with no dependencies.
 - **Export** → **Export specification**: Produces a table specification document (Excel or Google Spreadsheet).
 
-See [9. Export](https://github.com/kajitiluna/erd-designer/wiki/EN%E2%80%909.-Export) for details.
+See [[9. Export|EN‐9.-Export]] for details.
 
 ## 2.8 Saving and loading ERD files
 
@@ -199,8 +199,8 @@ You can import DDL generated from an existing database to create an ER diagram a
 
 > [!NOTE]
 > DDL import is experimental. Review the generated diagram afterwards and adjust manually as needed.
-> See [10. Import](https://github.com/kajitiluna/erd-designer/wiki/EN%E2%80%9010.-Import) for details and limitations.
+> See [[10. Import|EN‐10.-Import]] for details and limitations.
 
 ---
 
-> Next: [3. Screen Guide](https://github.com/kajitiluna/erd-designer/wiki/EN%E2%80%903.-Screen-Guide)
+> Next: [[3. Screen Guide|EN‐3.-Screen-Guide]]

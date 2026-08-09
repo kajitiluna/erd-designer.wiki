@@ -1,7 +1,7 @@
 # 9. エクスポート
 
-> 前: [8. 図の整理](https://github.com/kajitiluna/erd-designer/wiki/JP%E2%80%908.-Organizing-Diagram) ／
-> 次: [10. インポート](https://github.com/kajitiluna/erd-designer/wiki/JP%E2%80%9010.-Import)
+> 前: [[8. 図の整理|JP‐8.-Organizing-Diagram]] ／
+> 次: [[10. インポート|JP‐10.-Import]]
 
 エクスポートは、画面左のアクションパネルにある「**Export**」ボタンから行います。
 
@@ -45,7 +45,7 @@
 区切り文字は自由に指定できます（既定は ` : `）。Comment Style のセレクターと区切り文字の入力欄は、「Comments」にチェックが入っているときだけ有効になります。
 
 > [!TIP]
-> ここで指定した区切り文字は、[DDL インポート](https://github.com/kajitiluna/erd-designer/wiki/JP%E2%80%9010.-Import) の
+> ここで指定した区切り文字は、[[DDL インポート|JP‐10.-Import]] の
 > 「Comment separator」と対になります。エクスポートした DDL を再度インポートするときは、同じ区切り文字を指定してください。
 
 ### ファイル名と実行
@@ -154,4 +154,4 @@ SVG 形式で出力します。ベクター形式のため、拡大しても文�
 
 ---
 
-> 次のページ: [10. インポート](https://github.com/kajitiluna/erd-designer/wiki/JP%E2%80%9010.-Import)
+> 次のページ: [[10. インポート|JP‐10.-Import]]

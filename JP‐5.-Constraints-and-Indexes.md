@@ -1,10 +1,10 @@
 # 5. 制約とインデックス
 
-> 前: [4. テーブルとカラム](https://github.com/kajitiluna/erd-designer/wiki/JP%E2%80%904.-Tables-and-Columns) ／
-> 次: [6. リレーションシップ](https://github.com/kajitiluna/erd-designer/wiki/JP%E2%80%906.-Relationships)
+> 前: [[4. テーブルとカラム|JP‐4.-Tables-and-Columns]] ／
+> 次: [[6. リレーションシップ|JP‐6.-Relationships]]
 
 カラム単位の制約（Primary Key / Not Null / Unique / Default Value / CHECK）は
-[4. テーブルとカラム](https://github.com/kajitiluna/erd-designer/wiki/JP%E2%80%904.-Tables-and-Columns) を参照してください。
+[[4. テーブルとカラム|JP‐4.-Tables-and-Columns]] を参照してください。
 このページでは、テーブル単位で定義する**複合一意制約**と**インデックス**を扱います。
 
 ## 5.1 複合一意制約（Unique constraint）
@@ -130,4 +130,4 @@
 
 ---
 
-> 次のページ: [6. リレーションシップ](https://github.com/kajitiluna/erd-designer/wiki/JP%E2%80%906.-Relationships)
+> 次のページ: [[6. リレーションシップ|JP‐6.-Relationships]]

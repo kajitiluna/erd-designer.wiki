@@ -1,10 +1,10 @@
 # 5. Constraints and Indexes
 
-> Previous: [4. Tables and Columns](https://github.com/kajitiluna/erd-designer/wiki/EN%E2%80%904.-Tables-and-Columns) /
-> Next: [6. Relationships](https://github.com/kajitiluna/erd-designer/wiki/EN%E2%80%906.-Relationships)
+> Previous: [[4. Tables and Columns|EN‐4.-Tables-and-Columns]] /
+> Next: [[6. Relationships|EN‐6.-Relationships]]
 
 Per-column constraints (Primary Key / Not Null / Unique / Default Value / CHECK) are covered in
-[4. Tables and Columns](https://github.com/kajitiluna/erd-designer/wiki/EN%E2%80%904.-Tables-and-Columns).
+[[4. Tables and Columns|EN‐4.-Tables-and-Columns]].
 This page covers the table-level **composite unique constraints** and **indexes**.
 
 ## 5.1 Composite unique constraints
@@ -130,4 +130,4 @@ Constraint and index names are listed at the bottom of the table on the canvas; 
 
 ---
 
-> Next: [6. Relationships](https://github.com/kajitiluna/erd-designer/wiki/EN%E2%80%906.-Relationships)
+> Next: [[6. Relationships|EN‐6.-Relationships]]

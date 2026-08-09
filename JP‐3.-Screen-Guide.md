@@ -1,7 +1,7 @@
 # 3. 画面と基本操作
 
-> 前: [2. クイックスタート](https://github.com/kajitiluna/erd-designer/wiki/JP%E2%80%902.-Quick-Start) ／
-> 次: [4. テーブルとカラム](https://github.com/kajitiluna/erd-designer/wiki/JP%E2%80%904.-Tables-and-Columns)
+> 前: [[2. クイックスタート|JP‐2.-Quick-Start]] ／
+> 次: [[4. テーブルとカラム|JP‐4.-Tables-and-Columns]]
 
 このページは画面上の各パネル・メニューのリファレンスです。「どこに何があるか」を探すときに参照してください。
 
@@ -188,4 +188,4 @@ Perspective 選択中のみ有効になるスイッチです。ON にすると�
 
 ---
 
-> 次のページ: [4. テーブルとカラム](https://github.com/kajitiluna/erd-designer/wiki/JP%E2%80%904.-Tables-and-Columns)
+> 次のページ: [[4. テーブルとカラム|JP‐4.-Tables-and-Columns]]

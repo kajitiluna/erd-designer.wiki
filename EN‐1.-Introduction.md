@@ -1,6 +1,6 @@
 # 1. Introduction
 
-> Next: [2. Quick Start](https://github.com/kajitiluna/erd-designer/wiki/EN%E2%80%902.-Quick-Start)
+> Next: [[2. Quick Start|EN‐2.-Quick-Start]]
 
 ## 1.1 What is ERD Designer?
 
@@ -42,7 +42,7 @@ Place tables with the mouse and create relationships by drag and drop. The canva
 - **Agent plugin (CLI + skill)**: Lets Claude Code and GitHub Copilot CLI edit `.erd` files directly. No running app or MCP server is required.
 - **MCP Server**: A [Model Context Protocol](https://modelcontextprotocol.io/) server built into the VSCode extension lets AI assistants read and modify the diagram you have open.
 
-See [12. AI Agent Integration](https://github.com/kajitiluna/erd-designer/wiki/EN%E2%80%9012.-AI-Agent-Integration) for details.
+See [[12. AI Agent Integration|EN‐12.-AI-Agent-Integration]] for details.
 
 > [!NOTE]
 > The agent plugin and the MCP server are experimental. Their tool surface may change between releases. The visual editing features are stable.
@@ -68,7 +68,7 @@ ERD Designer is available in three forms. They differ in where the design is sto
 | Agent plugin (CLI) | — | Supported | Supported (with "Sync Google Drive") |
 | MCP Server | — | Supported | — |
 
-See [11. Editions](https://github.com/kajitiluna/erd-designer/wiki/EN%E2%80%9011.-Editions) for the details and limitations of each.
+See [[11. Editions|EN‐11.-Editions]] for the details and limitations of each.
 
 > [!IMPORTANT]
 > In every edition, multiple users cannot edit the same file simultaneously.
@@ -107,7 +107,7 @@ Other differences:
 - **Unique constraints at all**: not supported on BigQuery
 - **NULLS FIRST / LAST**: PostgreSQL
 
-See [9. Export](https://github.com/kajitiluna/erd-designer/wiki/EN%E2%80%909.-Export) for database-specific DDL details.
+See [[9. Export|EN‐9.-Export]] for database-specific DDL details.
 
 > [!TIP]
 > PostgreSQL/MySQL-compatible databases such as Amazon Aurora, CockroachDB, and TiDB can generally be modeled using the corresponding dialect.
@@ -125,4 +125,4 @@ See [9. Export](https://github.com/kajitiluna/erd-designer/wiki/EN%E2%80%909.-Ex
 
 ---
 
-> Next: [2. Quick Start](https://github.com/kajitiluna/erd-designer/wiki/EN%E2%80%902.-Quick-Start)
+> Next: [[2. Quick Start|EN‐2.-Quick-Start]]

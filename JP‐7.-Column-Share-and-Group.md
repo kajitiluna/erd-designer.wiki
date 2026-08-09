@@ -1,7 +1,7 @@
 # 7. カラムの共有と再利用
 
-> 前: [6. リレーションシップ](https://github.com/kajitiluna/erd-designer/wiki/JP%E2%80%906.-Relationships) ／
-> 次: [8. 図の整理](https://github.com/kajitiluna/erd-designer/wiki/JP%E2%80%908.-Organizing-Diagram)
+> 前: [[6. リレーションシップ|JP‐6.-Relationships]] ／
+> 次: [[8. 図の整理|JP‐8.-Organizing-Diagram]]
 
 ERD Designer には、カラム定義を横断的に統一するための仕組みが 2 つあります。
 
@@ -288,4 +288,4 @@ GroupName: 期間管理
 
 ---
 
-> 次のページ: [8. 図の整理](https://github.com/kajitiluna/erd-designer/wiki/JP%E2%80%908.-Organizing-Diagram)
+> 次のページ: [[8. 図の整理|JP‐8.-Organizing-Diagram]]

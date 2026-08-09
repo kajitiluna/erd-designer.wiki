@@ -1,7 +1,7 @@
 # 2. クイックスタート
 
-> 前: [1. はじめに](https://github.com/kajitiluna/erd-designer/wiki/JP%E2%80%901.-Introduction) ／
-> 次: [3. 画面と基本操作](https://github.com/kajitiluna/erd-designer/wiki/JP%E2%80%903.-Screen-Guide)
+> 前: [[1. はじめに|JP‐1.-Introduction]] ／
+> 次: [[3. 画面と基本操作|JP‐3.-Screen-Guide]]
 
 ## 2.1 まずサンプルを開いてみる
 
@@ -41,7 +41,7 @@
 > [!TIP]
 > VSCode 拡張では、拡張子 `.erd` の空ファイルを作成して開くと同じダイアログが表示されます。
 > Google Drive App では Google Drive 上で新規 ERD ファイルを作成します。詳しくは
-> [11. 利用形態別ガイド](https://github.com/kajitiluna/erd-designer/wiki/JP%E2%80%9011.-Editions) を参照してください。
+> [[11. 利用形態別ガイド|JP‐11.-Editions]] を参照してください。
 
 ## 2.3 最初の ER 図作成（5分で完了）
 
@@ -170,7 +170,7 @@ ERD Designer には 5 つの編集モードがあり、画面左のパネルで�
   - **interactive HTML** は、ブラウザで開いてパン・ズーム・Perspective 切り替えができる単一ファイルです。依存ライブラリなしで共有できます。
 - **Export** → **Export specification**: テーブル定義書（Excel または Google スプレッドシート）を出力します。
 
-詳細は [9. エクスポート](https://github.com/kajitiluna/erd-designer/wiki/JP%E2%80%909.-Export) を参照してください。
+詳細は [[9. エクスポート|JP‐9.-Export]] を参照してください。
 
 ## 2.8 ERD ファイルの保存と読み込み
 
@@ -198,8 +198,8 @@ ERD Designer には 5 つの編集モードがあり、画面左のパネルで�
 
 > [!NOTE]
 > DDL インポートは実験的機能です。取り込み後は生成された ER 図を確認し、必要に応じて手動で調整してください。
-> 詳細と制限事項は [10. インポート](https://github.com/kajitiluna/erd-designer/wiki/JP%E2%80%9010.-Import) を参照してください。
+> 詳細と制限事項は [[10. インポート|JP‐10.-Import]] を参照してください。
 
 ---
 
-> 次のページ: [3. 画面と基本操作](https://github.com/kajitiluna/erd-designer/wiki/JP%E2%80%903.-Screen-Guide)
+> 次のページ: [[3. 画面と基本操作|JP‐3.-Screen-Guide]]

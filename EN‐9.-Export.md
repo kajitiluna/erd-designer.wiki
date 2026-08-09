@@ -1,7 +1,7 @@
 # 9. Export
 
-> Previous: [8. Organizing the Diagram](https://github.com/kajitiluna/erd-designer/wiki/EN%E2%80%908.-Organizing-Diagram) /
-> Next: [10. Import](https://github.com/kajitiluna/erd-designer/wiki/EN%E2%80%9010.-Import)
+> Previous: [[8. Organizing the Diagram|EN‐8.-Organizing-Diagram]] /
+> Next: [[10. Import|EN‐10.-Import]]
 
 Exports are triggered from the **Export** button on the action panel on the left.
 
@@ -46,7 +46,7 @@ The separator can be customized freely (the default is ` : `). The Comment Style
 
 > [!TIP]
 > This separator pairs with "Comment separator" in
-> [DDL import](https://github.com/kajitiluna/erd-designer/wiki/EN%E2%80%9010.-Import).
+> [[DDL import|EN‐10.-Import]].
 > Use the same separator when importing DDL that ERD Designer exported.
 
 ### File name and execution
@@ -155,4 +155,4 @@ Select **Export** → **Save to ERD file** to save in ERD Designer's native form
 
 ---
 
-> Next: [10. Import](https://github.com/kajitiluna/erd-designer/wiki/EN%E2%80%9010.-Import)
+> Next: [[10. Import|EN‐10.-Import]]

@@ -1,7 +1,7 @@
 # 4. テーブルとカラム
 
-> 前: [3. 画面と基本操作](https://github.com/kajitiluna/erd-designer/wiki/JP%E2%80%903.-Screen-Guide) ／
-> 次: [5. 制約とインデックス](https://github.com/kajitiluna/erd-designer/wiki/JP%E2%80%905.-Constraints-and-Indexes)
+> 前: [[3. 画面と基本操作|JP‐3.-Screen-Guide]] ／
+> 次: [[5. 制約とインデックス|JP‐5.-Constraints-and-Indexes]]
 
 ## 4.1 テーブルの作成と配置
 
@@ -52,7 +52,7 @@ PostgreSQL / MS SQL Server / BigQuery / Snowflake では、テーブルにスキ
 
 > [!IMPORTANT]
 > スキーマを設定するには、あらかじめスキーマを作成しておく必要があります。作成されていない場合、テーブル編集ダイアログにスキーマの選択項目は表示されません。
-> 作成手順は [8. 図の整理](https://github.com/kajitiluna/erd-designer/wiki/JP%E2%80%908.-Organizing-Diagram) の「Schema 管理」を参照してください。
+> 作成手順は [[8. 図の整理|JP‐8.-Organizing-Diagram]] の「Schema 管理」を参照してください。
 
 > [!NOTE]
 > MySQL / MariaDB はスキーマとデータベースを同義として扱うため、ERD Designer ではスキーマ設定を提供していません。SQLite も同様です。
@@ -147,7 +147,7 @@ ${start_date} <= ${end_date}
 
 > [!IMPORTANT]
 > リレーションで参照されているカラムは、参照整合性を保つためデータ型を変更できません。
-> 詳しくは [7. カラムの共有と再利用](https://github.com/kajitiluna/erd-designer/wiki/JP%E2%80%907.-Column-Share-and-Group) を参照してください。
+> 詳しくは [[7. カラムの共有と再利用|JP‐7.-Column-Share-and-Group]] を参照してください。
 
 ## 4.7 制約と初期値
 
@@ -170,7 +170,7 @@ ${start_date} <= ${end_date}
 **外部キーについて**
 
 外部キーは、カラム編集ダイアログではなくリレーションの作成によって設定します。
-[6. リレーションシップ](https://github.com/kajitiluna/erd-designer/wiki/JP%E2%80%906.-Relationships) を参照してください。
+[[6. リレーションシップ|JP‐6.-Relationships]] を参照してください。
 
 ### Check タブ（カラムレベルの CHECK 制約）
 
@@ -204,8 +204,8 @@ BigQuery を選択している場合、カラムをネストしたフィール�
 - キャンバス検索（`Ctrl+F`）では、ネストしたフィールドを個別に検索できます
 
 STRUCT の定義も通常のカラムと同様に共有モデルとして再利用できます。詳しくは
-[7. カラムの共有と再利用](https://github.com/kajitiluna/erd-designer/wiki/JP%E2%80%907.-Column-Share-and-Group) を参照してください。
+[[7. カラムの共有と再利用|JP‐7.-Column-Share-and-Group]] を参照してください。
 
 ---
 
-> 次のページ: [5. 制約とインデックス](https://github.com/kajitiluna/erd-designer/wiki/JP%E2%80%905.-Constraints-and-Indexes)
+> 次のページ: [[5. 制約とインデックス|JP‐5.-Constraints-and-Indexes]]

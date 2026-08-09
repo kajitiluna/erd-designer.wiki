@@ -1,7 +1,7 @@
 # 8. Organizing the Diagram (Memo / Perspective / Schema)
 
-> Previous: [7. Column Share and Group](https://github.com/kajitiluna/erd-designer/wiki/EN%E2%80%907.-Column-Share-and-Group) /
-> Next: [9. Export](https://github.com/kajitiluna/erd-designer/wiki/EN%E2%80%909.-Export)
+> Previous: [[7. Column Share and Group|EN‐7.-Column-Share-and-Group]] /
+> Next: [[9. Export|EN‐9.-Export]]
 
 ---
 
@@ -283,4 +283,4 @@ Schemas are treated as datasets and emitted as `dataset_name.table_name`.
 
 ---
 
-> Next: [9. Export](https://github.com/kajitiluna/erd-designer/wiki/EN%E2%80%909.-Export)
+> Next: [[9. Export|EN‐9.-Export]]
