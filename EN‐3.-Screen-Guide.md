@@ -1,7 +1,7 @@
 # 3. Screen Guide
 
 > Previous: [[2. Quick Start|EN‐2.-Quick-Start]] /
-> Next: [[4. Tables and Columns|EN‐4.-Tables-and-Columns]]
+> Next: [[4. Keyboard Shortcuts|EN‐4.-Keyboard-Shortcuts]]
 
 This page is a reference for the panels and menus on screen. Use it to find where something lives.
 
@@ -10,7 +10,7 @@ This page is a reference for the panels and menus on screen. Use it to find wher
 The browser edition's start screen has three buttons.
 
 - **+ Create New ER Diagram**: Create a diagram by specifying a name and a database.
-- **Import from .erd file**: Load a saved `.erd` file.
+- **Import from .erd / .erm file**: Load a saved `.erd` file, or convert an ERMaster `.erm` file into a new diagram (see [[12. Import|EN‐12.-Import]]).
 - **Open sample diagram**: Open a ready-made e-commerce sample diagram.
 
 The start screen also lists recently edited documents; click one to resume.
@@ -43,7 +43,9 @@ Located at the top left. It contains:
 
   ![action-panel](images/3-02_action-panel.png)
 
-Located on the left side, with five modes. `Esc` returns to **Select** from any mode.
+Located on the left side by default, with five modes. The panel can be moved and switched to a compact layout (see [3.11](#311-control-panel)).
+Keys switch the mode: `Esc` returns to **Select** from any mode, `G` is Grab, `T` is Table, `R` is Relation, and `M` is Memo.
+After you confirm the dialog of a new table or relation, the mode returns to **Select**.
 
 ### Select mode
 - **Purpose**: The default mode for selecting and manipulating existing elements
@@ -73,7 +75,7 @@ Located on the left side, with five modes. `Esc` returns to **Select** from any 
 
 ## 3.4 Action panel
 
-Located below the edit mode panel.
+Part of the same control panel, below the edit mode panel.
 
 ### Default color
 Sets the background color used for newly created tables and memos.
@@ -116,6 +118,9 @@ Chooses how table and column names are displayed.
 | **Logical** | Logical name only |
 | **Both** | `logical name / physical name` |
 
+> [!NOTE]
+> While Name Style is **Physical**, the logical name field is hidden in the table, column, struct-column, and Column Group edit dialogs, and the logical name column is hidden in search results.
+
 ### Show Columns
 Limits which columns appear on the canvas — useful for an overview of a large schema.
 
@@ -130,7 +135,13 @@ This setting applies to the canvas, SVG export, and the canvas search panel.
 
 > [!TIP]
 > Even while columns are hidden, selecting a table and hovering over it shows the full column list in a popup.
-> It does not appear when "Show Columns" is set to "All Columns".
+> It does not appear when "Show Columns" is set to "All Columns", except when the canvas is zoomed out below 50%.
+
+> [!NOTE]
+> When the zoom is below 50%, selecting a table always shows the popup, whatever "Show Columns" is set to.
+> It starts with the table name in the table's header color, so you can identify a table whose text is too small to read.
+>
+> ![zoomed-out-tooltip](images/3-09_zoomed-out-tooltip.png)
 
 ### Show Relation Names
 Draws relation names as labels on the canvas. When ON, labels can be dragged to reposition, and their color, font size, bold, italic, and strikethrough can be changed.
@@ -145,6 +156,7 @@ Draws relation names as labels on the canvas. When ON, labels can be dragged to 
 - **Composite unique constraints**: A `+` is shown on member columns
 - **Indexes**: A `*` is shown on indexed columns
 - **Descriptions**: Hovering a table or column that has a description shows it as a tooltip
+- **Relation summary**: Selecting a relation line shows a summary card above its control panel (see [[7. Relationships|EN‐7.-Relationships]])
 
   ![column-constraint](images/3-03_column-constraint.png)
 
@@ -172,20 +184,57 @@ Choose a zoom level from the scale panel at the bottom right. Zooming with `Ctrl
 
 ## 3.9 Keyboard shortcuts
 
-| Action | Windows / Linux | macOS |
-|---|---|---|
-| Undo | `Ctrl+Z` | `Cmd+Z` |
-| Redo | `Ctrl+Y` / `Ctrl+Shift+Z` | `Cmd+Y` / `Cmd+Shift+Z` |
-| Delete selection | `Delete` / `Backspace` | `Delete` / `Backspace` |
-| Return to Select mode | `Esc` | `Esc` |
-| Open canvas search | `Ctrl+F` | `Cmd+F` |
-| Search: next / previous match | `Enter` / `Shift+Enter` | `Enter` / `Shift+Enter` |
-| Close search | `Esc` | `Esc` |
-| Zoom | `Ctrl` + wheel | `Cmd` + wheel |
-| Pan | Wheel, right-click / middle-click drag | Wheel, right-click / middle-click drag |
-| Multi-select | `Ctrl` + click, rubber-band drag | `Cmd` + click, rubber-band drag |
-| Confirm a dialog | `Enter` (while a text field has focus) | `Enter` |
+The full list is in [[4. Keyboard Shortcuts|EN‐4.-Keyboard-Shortcuts]]. The most useful keys:
+
+| Action | Key (`Cmd` on macOS) |
+|---|---|
+| Switch edit mode | `Esc` (Select) / `G` (Grab) / `T` (Table) / `R` (Relation) / `M` (Memo) |
+| Undo / Redo | `Ctrl+Z` / `Ctrl+Y` |
+| Duplicate selected tables | `Ctrl+D` |
+| Open canvas search | `Ctrl+F` |
+| Confirm a dialog | `Ctrl+Enter` |
+| Show the shortcut list | `/` |
+
+## 3.10 Theme
+
+The theme button at the top right, next to the search icon, switches the color theme. Click it to open the options.
+
+![theme-menu](images/3-06_theme-menu.png)
+
+| Option | Behavior |
+|---|---|
+| **Light** | Light theme (the initial theme) |
+| **Dark** | Dark theme |
+| **Default** | Follows the OS color setting in the browser, and the color theme in VS Code |
+
+![dark-canvas](images/3-07_dark-canvas.png)
+
+- The choice is saved and shared across browser tabs and VS Code panels.
+- Table, memo, and relation colors are adjusted automatically for dark backgrounds. The colors saved in the `.erd` file do not change.
+- PNG and specification exports are always rendered in light. HTML and SVG exports have their own theme selector; see [[11. Export|EN‐11.-Export]].
+
+## 3.11 Control panel
+
+The edit mode panel (3.3) and the action panel (3.4) together form the control panel. It is not fixed to the left edge.
+
+- **Move**: Drag the handle at the top of the panel to place it anywhere on the screen.
+- **Compact layout**: Double-click the handle to switch between the normal layout and a compact, horizontal layout at the bottom left of the screen. Switching returns the panel to that layout's initial position.
+- **Remembered layout**: The chosen layout (normal or compact) is remembered for the next session. The dragged position is not.
+- **Help button**: The help icon (the **Shortcuts** button in the normal layout) opens the shortcut help panel; see [[4. Keyboard Shortcuts|EN‐4.-Keyboard-Shortcuts]].
+
+![control-panel-compact](images/3-08_control-panel-compact.png)
+
+## 3.12 Dialogs
+
+The table, column, struct-column, relation, Column Group, Perspective, DB Schema, and search dialogs share the same behavior.
+
+- **Move**: Drag the dialog header.
+- **Resize**: Drag any edge or corner.
+- **Remembered size and position**: Some dialogs remember their last position and size for the session.
+- **Focus**: When a dialog opens, its first field has focus, so you can type immediately.
+
+Confirm and close dialogs from the keyboard with `Ctrl/Cmd+Enter` and `Esc`; see [[4. Keyboard Shortcuts|EN‐4.-Keyboard-Shortcuts]].
 
 ---
 
-> Next: [[4. Tables and Columns|EN‐4.-Tables-and-Columns]]
+> Next: [[4. Keyboard Shortcuts|EN‐4.-Keyboard-Shortcuts]]

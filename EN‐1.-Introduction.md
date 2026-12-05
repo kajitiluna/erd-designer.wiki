@@ -42,10 +42,14 @@ Place tables with the mouse and create relationships by drag and drop. The canva
 - **Agent plugin (CLI + skill)**: Lets Claude Code and GitHub Copilot CLI edit `.erd` files directly. No running app or MCP server is required.
 - **MCP Server**: A [Model Context Protocol](https://modelcontextprotocol.io/) server built into the VSCode extension lets AI assistants read and modify the diagram you have open.
 
-See [[12. AI Agent Integration|EN‐12.-AI-Agent-Integration]] for details.
+See [[14. AI Agent Integration|EN‐14.-AI-Agent-Integration]] for details.
 
 > [!NOTE]
 > The agent plugin and the MCP server are experimental. Their tool surface may change between releases.
+
+### Dark theme
+
+A theme button on the canvas switches between Light, Dark, and Default (follows the OS or VS Code setting). Table, memo, and relation colors are adjusted for dark backgrounds without changing the colors saved in the `.erd` file.
 
 ### DDL import (Experimental)
 
@@ -54,13 +58,21 @@ Import DDL generated from an existing database to build an ER diagram automatica
 > [!NOTE]
 > DDL import is experimental. Complex DDL syntax such as views, triggers, and partitions is not supported.
 
+### ERMaster (.erm) import
+
+Diagrams created with ERMaster can be opened directly and are converted into an ERD Designer diagram. See [[12. Import|EN‐12.-Import]].
+
+### Schema verification CLI
+
+`@kajitiluna/erd-cli` compares a `.erd` design with another revision or a live database (PostgreSQL / MySQL / MariaDB) from the command line or CI, and can draft the `ALTER` statements that close the gap. See [[15. Schema Verification CLI|EN‐15.-Schema-Verification-CLI]].
+
 ## 1.3 Editions
 
 ERD Designer is available in three forms. They differ in where the design is stored and in a few input/output details.
 
 | | Browser (online tool) | VSCode extension | Google Drive app |
 |---|:---|:---|:---|
-| Entry point | [kajitiluna.github.io/erd-designer](https://kajitiluna.github.io/erd-designer) | [VS Code Marketplace](https://marketplace.visualstudio.com/items?itemName=kajitiluna.erd-designer) | [Google Workspace Marketplace](https://workspace.google.com/marketplace/app/erd_designer/952307856491) |
+| Entry point | [kajitiluna.github.io/erd-designer](https://kajitiluna.github.io/erd-designer) | [VS Code Marketplace](https://marketplace.visualstudio.com/items?itemName=kajitiluna.erd-designer) / [Open VSX](https://open-vsx.org/extension/kajitiluna/erd-designer) | [Google Workspace Marketplace](https://workspace.google.com/marketplace/app/erd_designer/952307856491) |
 | Storage | Browser IndexedDB | Local file (`.erd`) | Google Drive |
 | Spec export | Excel | Excel | Google Spreadsheet |
 | `.erd` in/out | Export / Import | Open the file directly | Open the file on Drive directly |
@@ -68,7 +80,7 @@ ERD Designer is available in three forms. They differ in where the design is sto
 | Agent plugin (CLI) | — | Supported | Supported (with "Sync Google Drive") |
 | MCP Server | — | Supported | — |
 
-See [[11. Editions|EN‐11.-Editions]] for the details and limitations of each.
+See [[13. Editions|EN‐13.-Editions]] for the details and limitations of each.
 
 ## 1.4 Where your data lives
 
@@ -104,7 +116,7 @@ Other differences:
 - **Unique constraints at all**: not supported on BigQuery
 - **NULLS FIRST / LAST**: PostgreSQL
 
-See [[9. Export|EN‐9.-Export]] for database-specific DDL details.
+See [[11. Export|EN‐11.-Export]] for database-specific DDL details.
 
 > [!TIP]
 > PostgreSQL/MySQL-compatible databases such as Amazon Aurora, CockroachDB, and TiDB can generally be modeled using the corresponding dialect.
@@ -119,6 +131,14 @@ See [[9. Export|EN‐9.-Export]] for database-specific DDL details.
   - Visual Studio Code 1.105.0 or later (VSCode extension)
 - **Knowledge prerequisites**: Basic database design knowledge (tables, columns, primary keys, foreign keys, normalization, relationships)
 - **Typical use**: The database design phase of new application development, and visualization of existing databases
+
+## 1.7 License
+
+ERD Designer is licensed under the Apache License 2.0 with the Commons Clause License Condition v1.0 added. Commercial use is permitted, but selling the software itself, or a product or service based on it, is not.
+
+Releases published before this license change remain under the Apache License 2.0 only.
+
+For the full terms, see [LICENSE](https://github.com/kajitiluna/erd-designer/blob/main/LICENSE) and [NOTICE](https://github.com/kajitiluna/erd-designer/blob/main/NOTICE) in the repository.
 
 ---
 

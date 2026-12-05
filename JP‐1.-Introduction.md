@@ -42,10 +42,14 @@ Eclipse 用の ER モデリングツールとして広く使用されていた [
 - **Agent plugin（CLI + skill）**: Claude Code や GitHub Copilot CLI から `.erd` ファイルを直接編集できます。アプリや MCP サーバーの起動は不要です。
 - **MCP サーバー**: VSCode 拡張に組み込まれた [Model Context Protocol](https://modelcontextprotocol.io/) サーバー経由で、開いている ER 図を AI アシスタントが読み書きできます。
 
-詳細は [[12. AI エージェント連携|JP‐12.-AI-Agent-Integration]] を参照してください。
+詳細は [[14. AI エージェント連携|JP‐14.-AI-Agent-Integration]] を参照してください。
 
 > [!NOTE]
 > Agent plugin と MCP サーバーは実験的機能（Experimental）です。ツールの仕様はリリース間で変更される可能性があります。
+
+### ダークテーマ
+
+キャンバス上のテーマボタンで、Light、Dark、Default（OS または VS Code の設定に従う）を切り替えられます。テーブル・メモ・リレーションの色はダーク背景向けに調整されますが、`.erd` ファイルに保存された色は変更されません。
 
 ### DDL インポート（Experimental）
 
@@ -54,13 +58,21 @@ Eclipse 用の ER モデリングツールとして広く使用されていた [
 > [!NOTE]
 > DDL インポート機能は実験的機能（Experimental）です。ビュー・トリガー・パーティションなど、複雑な DDL 構文には対応していません。
 
+### ERMaster（.erm）インポート
+
+ERMaster で作成した図を直接開くと、ERD Designer の図に変換されます。詳細は [[12. インポート|JP‐12.-Import]] を参照してください。
+
+### スキーマ検証 CLI
+
+`@kajitiluna/erd-cli` は、`.erd` の設計を別のリビジョンや稼働中のデータベース（PostgreSQL / MySQL / MariaDB）とコマンドラインや CI から比較し、差分を埋める `ALTER` 文の下書きも生成できます。詳細は [[15. スキーマ検証 CLI|JP‐15.-Schema-Verification-CLI]] を参照してください。
+
 ## 1.3 利用形態（エディション）
 
 ERD Designer は 3 つの形態で利用できます。設計データの保存先と一部の機能が異なります。
 
 | | ブラウザ（オンラインツール） | VSCode 拡張 | Google Drive App |
 |---|:---|:---|:---|
-| 入口 | [kajitiluna.github.io/erd-designer](https://kajitiluna.github.io/erd-designer) | [VS Code Marketplace](https://marketplace.visualstudio.com/items?itemName=kajitiluna.erd-designer) | [Google Workspace Marketplace](https://workspace.google.com/marketplace/app/erd_designer/952307856491) |
+| 入口 | [kajitiluna.github.io/erd-designer](https://kajitiluna.github.io/erd-designer) | [VS Code Marketplace](https://marketplace.visualstudio.com/items?itemName=kajitiluna.erd-designer) / [Open VSX](https://open-vsx.org/extension/kajitiluna/erd-designer) | [Google Workspace Marketplace](https://workspace.google.com/marketplace/app/erd_designer/952307856491) |
 | 保存先 | ブラウザの IndexedDB | ローカルファイル（`.erd`） | Google Drive |
 | 定義書の出力 | Excel | Excel | Google スプレッドシート |
 | `.erd` の入出力 | エクスポート／インポート | ファイルを直接開く | Drive 上のファイルを直接開く |
@@ -69,7 +81,7 @@ ERD Designer は 3 つの形態で利用できます。設計データの保存�
 | MCP サーバー | — | 対応 | — |
 
 各エディションの詳しい使い方・制約は
-[[11. 利用形態別ガイド|JP‐11.-Editions]] を参照してください。
+[[13. 利用形態別ガイド|JP‐13.-Editions]] を参照してください。
 
 ## 1.4 データの保存場所とプライバシー
 
@@ -105,7 +117,7 @@ DDL エクスポート／インポートは以下のデータベースに対応�
 - **NULLS FIRST / LAST の指定**: PostgreSQL
 
 各データベース固有の DDL 出力の詳細は
-[[9. エクスポート|JP‐9.-Export]] を参照してください。
+[[11. エクスポート|JP‐11.-Export]] を参照してください。
 
 > [!TIP]
 > Amazon Aurora、CockroachDB、TiDB のような PostgreSQL / MySQL 互換データベースは、対応する方言を選ぶことで概ねモデリングできます。
@@ -120,6 +132,14 @@ DDL エクスポート／インポートは以下のデータベースに対応�
   - Visual Studio Code 1.105.0 以降（VSCode 拡張の場合）
 - **知識的前提条件**: データベース設計の基礎知識（テーブル、カラム、主キー、外部キー、正規化、リレーションシップ等）
 - **利用場面**: 新規アプリケーション開発におけるデータベース設計フェーズ、および既存データベースの可視化
+
+## 1.7 ライセンス
+
+ERD Designer は、Apache License 2.0 に Commons Clause License Condition v1.0 を加えたライセンスで提供されます。商用利用は可能ですが、ソフトウェア自体、またはそれを基にした製品・サービスの販売はできません。
+
+このライセンス変更より前に公開されたリリースは、引き続き Apache License 2.0 のみが適用されます。
+
+条件の全文は、リポジトリの [LICENSE](https://github.com/kajitiluna/erd-designer/blob/main/LICENSE) と [NOTICE](https://github.com/kajitiluna/erd-designer/blob/main/NOTICE) を参照してください。
 
 ---
 

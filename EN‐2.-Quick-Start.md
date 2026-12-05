@@ -39,7 +39,7 @@ If you want to see the editor in action before drawing anything, click **Open sa
 > [!TIP]
 > In the VSCode extension, create an empty file with the `.erd` extension and open it to get the same dialog.
 > In the Google Drive app, create a new ERD file from Google Drive. See
-> [[11. Editions|EN‐11.-Editions]] for details.
+> [[13. Editions|EN‐13.-Editions]] for details.
 
 ## 2.3 Your first ER diagram (5 minutes)
 
@@ -47,13 +47,14 @@ We'll use a simple blog system as the example.
 
 ### Step 1: Create the user table (1 minute)
 
-1. Select **Table** from the edit mode panel on the left.
+1. Select **Table** from the edit mode panel (or press `T`).
 2. Click an empty spot on the canvas.
 3. Enter `user` in the table name field.
 
    ![add-table](images/2-03_add-table.png)
 
-4. Click **OK** to confirm. You can also press `Enter` while a text field has focus.
+4. Click **OK** to confirm. You can also press `Enter` while a text field has focus, or `Ctrl+Enter` (`Cmd+Enter`) from anywhere in the dialog.
+   The edit mode then returns to Select.
 
 ### Step 2: Define the user table columns (2 minutes)
 
@@ -83,7 +84,7 @@ We'll use a simple blog system as the example.
 
 ### Step 3: Create the post table and a relationship (2 minutes)
 
-1. Select **Table** again and click an empty spot on the canvas.
+1. Select **Table** again (or press `T`) and click an empty spot on the canvas.
 2. Enter `post` as the table name.
 3. Add the following columns:
 
@@ -109,33 +110,46 @@ We'll use a simple blog system as the example.
      > [!NOTE]
      > A reused column references the same definition. If you change the `user_id` type on the post table, the same change applies to `user_id` on the user table.
 
-4. **Create the relationship**: Select **Relation** from the edit mode panel.
+4. **Create the relationship**: Select **Relation** from the edit mode panel (or press `R`).
 5. Press the mouse button on the user table and drag to the post table (clicking user and then post also works).
 
    ![add-relation](images/2-08_add-relation.gif)
 
-6. In the relation dialog, confirm that `user.user_id` maps to `post.user_id` and click **OK**.
+6. In the relation dialog, choose `post.user_id` as the **Foreign column** for `user.user_id` (**OK** stays disabled until a foreign column is chosen), then click **OK**.
 
    ![edit-relation](images/2-09_edit-relation.png)
 
 ## 2.4 Edit modes at a glance
 
-ERD Designer has five edit modes, switched from the panel on the left.
+ERD Designer has five edit modes, switched from the edit mode panel (on the left by default) or with a key.
 
-- **Select**: The default mode for selecting, moving, and editing tables, relations, and memos
-- **Grab**: Pan the whole canvas by dragging
-- **Table**: Click on the canvas to create a new table
-- **Relation**: Drag from the parent table to the child table to create a relation
-- **Memo**: Click on the canvas to place a memo (sticky note)
+| Mode | Key | Purpose |
+|---|---|---|
+| **Select** | `Esc` | The default mode for selecting, moving, and editing tables, relations, and memos |
+| **Grab** | `G` | Pan the whole canvas by dragging |
+| **Table** | `T` | Click on the canvas to create a new table |
+| **Relation** | `R` | Drag from the parent table to the child table to create a relation |
+| **Memo** | `M` | Click on the canvas to place a memo (sticky note) |
 
 > [!TIP]
-> `Esc` returns to Select mode from any mode. Staying in Table mode is efficient while creating several tables in a row.
+> `Esc` returns to Select mode from any mode. After you confirm the dialog of a new table or relation, the mode returns to Select too,
+> so press `T` or `R` again to create the next one. The keys are ignored with a modifier key held and while a text field has focus.
+> See [[4. Keyboard Shortcuts|EN‐4.-Keyboard-Shortcuts]] for every shortcut.
+
+> [!TIP]
+> The panel on the left can be made smaller to leave more room for the canvas. Double-click the handle at the top of the panel
+> to switch to the compact layout, shown horizontally at the bottom left of the screen (double-click again to switch back).
+> Drag the handle to move the panel anywhere. The chosen layout is remembered for the next session.
+> See "3.11 Control panel" in [[3. Screen Guide|EN‐3.-Screen-Guide]] for details.
+>
+> ![control-panel-compact](images/3-08_control-panel-compact.png)
 
 ## 2.5 Basic canvas operations
 
 | Action | How |
 |---|---|
 | Scroll (pan) | Mouse wheel, or right-click / middle-click drag |
+| Scroll horizontally | `Shift` + wheel (on every OS) |
 | Zoom | `Ctrl` + wheel (`Cmd` + wheel on macOS), or the scale selector at the bottom right |
 | Move a table | Drag it in Select mode |
 | Multi-select | Rubber-band drag from empty space, or `Ctrl` (`Cmd`) + click |
@@ -168,7 +182,7 @@ The canvas is boundless, so there is no limit to where tables can be placed.
   - **interactive HTML** is a single file you can open in a browser to pan, zoom, and switch perspectives, with no dependencies.
 - **Export** → **Export specification**: Produces a table specification document (Excel or Google Spreadsheet).
 
-See [[9. Export|EN‐9.-Export]] for details.
+See [[11. Export|EN‐11.-Export]] for details.
 
 ## 2.8 Saving and loading ERD files
 
@@ -179,8 +193,8 @@ See [[9. Export|EN‐9.-Export]] for details.
 
 **Loading (browser edition)**
 
-1. Select **Import from .erd file** on the start screen.
-2. Choose the saved `.erd` file to restore the diagram.
+1. Select **Import from .erd / .erm file** on the start screen.
+2. Choose the saved `.erd` file to restore the diagram. An ERMaster `.erm` file is converted into a new diagram.
 
 > [!NOTE]
 > The VSCode extension and the Google Drive app open and edit `.erd` files directly, so these steps are not needed there.
@@ -196,7 +210,7 @@ You can import DDL generated from an existing database to create an ER diagram a
 
 > [!NOTE]
 > DDL import is experimental. Review the generated diagram afterwards and adjust manually as needed.
-> See [[10. Import|EN‐10.-Import]] for details and limitations.
+> See [[12. Import|EN‐12.-Import]] for details and limitations.
 
 ---
 
