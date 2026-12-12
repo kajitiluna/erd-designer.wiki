@@ -167,6 +167,7 @@ The canvas is boundless, so there is no limit to where tables can be placed.
    - **Indexes**: `CREATE INDEX` statements (recommended: ON)
    - **Foreign Keys**: `ALTER TABLE` statements adding foreign key constraints (recommended: ON)
    - **Schemas**: Include schema names (schema-capable databases only)
+   - **Table templates**: Extra queries for each matching table (see [[11. Export|EN‐11.-Export]])
    - **Comments**: Table and column comments. When ON, you can also pick a **Comment Style**
      - **Logical Name**: Use the logical name only (default)
      - **Logical Name + Description**: Join the logical name and the description with a separator

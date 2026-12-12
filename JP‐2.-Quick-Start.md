@@ -166,6 +166,7 @@ ERD Designer には 5 つの編集モードがあり、編集モードパネル�
    - **Indexes**: `CREATE INDEX` 文（性能面から推奨: ON）
    - **Foreign Keys**: 外部キー制約を追加する `ALTER TABLE` 文（推奨: ON）
    - **Schemas**: スキーマ名を含める（スキーマ対応データベースのみ）
+   - **Table templates**: 条件に一致するテーブルごとの追加クエリ（[[11. エクスポート|JP‐11.-Export]] を参照）
    - **Comments**: テーブル・カラムのコメント。ON にすると **Comment Style** を選べます
      - **Logical Name**: 論理名のみをコメントにする（既定）
      - **Logical Name + Description**: 論理名と説明を区切り文字で連結する

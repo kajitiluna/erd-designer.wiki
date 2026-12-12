@@ -37,6 +37,7 @@
 | **Perspective** | Perspective 管理画面を開く |
 | **Column Group** | Column Group 管理画面を開く |
 | **DB Schema** | スキーマ管理画面を開く（PostgreSQL / MS SQL Server / BigQuery / Snowflake のみ表示） |
+| **DDL Templates** | DDL テンプレート管理画面を開く（[[11. エクスポート|JP‐11.-Export]] を参照） |
 | **Import from DDL** | DDL スクリプトから ER 図をインポートする（Experimental） |
 
 ## 3.3 編集モードパネル

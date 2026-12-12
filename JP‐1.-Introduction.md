@@ -20,7 +20,7 @@ Eclipse 用の ER モデリングツールとして広く使用されていた [
 
 | 形式 | 内容 |
 |---|---|
-| DDL | 選択したデータベース向けの `CREATE TABLE` 文などを生成。テーブル・インデックス・外部キー・コメント・スキーマを個別に選択可能 |
+| DDL | 選択したデータベース向けの `CREATE TABLE` 文などを生成。テーブル・インデックス・外部キー・コメント・スキーマを個別に選択可能。条件に一致するテーブルごとの追加クエリ（DDL テンプレート）も加えられる |
 | 画像 | PNG のほか、パン／ズームと Perspective 切り替えができる **interactive HTML**、および **interactive SVG** を出力 |
 | テーブル定義書 | オンラインツール／VSCode 拡張では Excel（`.xlsx`）、Google Drive App では Google スプレッドシート |
 | `.erd` ファイル | ERD Designer のネイティブ形式。JSON なので Git 差分がそのまま読める |
@@ -64,7 +64,7 @@ ERMaster で作成した図を直接開くと、ERD Designer の図に変換さ�
 
 ### スキーマ検証 CLI
 
-`@kajitiluna/erd-cli` は、`.erd` の設計を別のリビジョンや稼働中のデータベース（PostgreSQL / MySQL / MariaDB）とコマンドラインや CI から比較し、差分を埋める `ALTER` 文の下書きも生成できます。詳細は [[15. スキーマ検証 CLI|JP‐15.-Schema-Verification-CLI]] を参照してください。
+`@kajitiluna/erd-cli` は、`.erd` の設計を別のリビジョンや稼働中のデータベース（PostgreSQL / MySQL / MariaDB）とコマンドラインや CI から比較し、差分を埋める `CREATE TABLE` 文と `ALTER` 文の下書きも生成できます。設計の DDL を出力する（`export-ddl`）こともできます。詳細は [[15. スキーマ検証 CLI|JP‐15.-Schema-Verification-CLI]] を参照してください。
 
 ## 1.3 利用形態（エディション）
 

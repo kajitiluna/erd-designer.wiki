@@ -37,6 +37,7 @@ Located at the top left. It contains:
 | **Perspective** | Opens the Perspective management screen |
 | **Column Group** | Opens the Column Group management screen |
 | **DB Schema** | Opens the schema management screen (shown only for PostgreSQL / MS SQL Server / BigQuery / Snowflake) |
+| **DDL Templates** | Opens the DDL template management screen (see [[11. Export|EN‐11.-Export]]) |
 | **Import from DDL** | Import an ER diagram from a DDL script (Experimental) |
 
 ## 3.3 Edit mode panel

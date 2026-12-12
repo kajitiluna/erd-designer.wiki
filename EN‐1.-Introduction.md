@@ -20,7 +20,7 @@ Place tables with the mouse and create relationships by drag and drop. The canva
 
 | Format | Contents |
 |---|---|
-| DDL | `CREATE TABLE` and related statements for the selected database. Tables, indexes, foreign keys, comments, and schemas can be selected individually |
+| DDL | `CREATE TABLE` and related statements for the selected database. Tables, indexes, foreign keys, comments, and schemas can be selected individually. Extra queries for each matching table (DDL templates) can be added |
 | Image | PNG, plus **interactive HTML** with pan/zoom and perspective switching, and **interactive SVG** |
 | Specification document | Excel (`.xlsx`) in the browser app and the VSCode extension; Google Spreadsheet in the Google Drive app |
 | `.erd` file | ERD Designer's native format. Being JSON, schema changes show up as a readable diff |
@@ -64,7 +64,7 @@ Diagrams created with ERMaster can be opened directly and are converted into an 
 
 ### Schema verification CLI
 
-`@kajitiluna/erd-cli` compares a `.erd` design with another revision or a live database (PostgreSQL / MySQL / MariaDB) from the command line or CI, and can draft the `ALTER` statements that close the gap. See [[15. Schema Verification CLI|EN‐15.-Schema-Verification-CLI]].
+`@kajitiluna/erd-cli` compares a `.erd` design with another revision or a live database (PostgreSQL / MySQL / MariaDB) from the command line or CI, and can draft the `CREATE TABLE` and `ALTER` statements that close the gap. It can also export a design's DDL (`export-ddl`). See [[15. Schema Verification CLI|EN‐15.-Schema-Verification-CLI]].
 
 ## 1.3 Editions
 
