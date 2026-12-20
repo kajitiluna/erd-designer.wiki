@@ -32,16 +32,28 @@ ERD Designer では、外部キーはリレーションを引くことで設定�
 | 項目 | 内容 |
 |---|---|
 | **Relation Name** | リレーション名。「Show Relation Names」が ON のとき、キャンバス上のラベルとして表示されます |
+| **Virtual** | **Relation Name** の右にあるスイッチ（ヘルプのツールチップ付き）です。ON にすると、リレーションは破線で描画され、外部キー制約は作成されません（7.3 を参照）。既定は OFF です |
 | **Foreign column** | 親テーブルの各主キーに対応する子テーブルのカラムを選択します |
 | **Cardinality** | 親側・子側それぞれの多重度を `1` / `0..1` / `0..N` / `1..N` から選択します |
-| **ON UPDATE** / **ON DELETE** | 参照アクションを `RESTRICT` / `SET NULL` / `CASCADE` / `NO ACTION` / `SET DEFAULT` から選択します（既定は `RESTRICT`） |
+| **ON UPDATE** / **ON DELETE** | 参照アクションを `RESTRICT` / `SET NULL` / `CASCADE` / `NO ACTION` / `SET DEFAULT` から選択します（既定は `RESTRICT`）。**Virtual** が ON の間はロックされ（グレーアウト）、変更できません |
 
   ![edit-relation](images/7-01_relation-edit.png)
 
 > [!NOTE]
 > Relation Name を空にすると、キャンバス上のラベル表示もクリアされます。
 
-## 7.3 リレーションシップの種類
+## 7.3 仮想リレーション（Virtual）
+
+データベースの制約を作らずに、テーブル間の論理的な参照だけを図に描きたい場合（アプリケーション側で整合性を保つ参照や、システムをまたぐ参照など）は、仮想リレーションを使います。
+
+- リレーション編集ダイアログで **Virtual** を ON にします。仮想リレーションは破線で描画され、破線の間隔は線の太さに比例します
+- DDL では外部キー制約として出力されず、仕様書エクスポートの `Foreign Key` 列にも表示されず、`erd-cli` のスキーマ比較（`erd-diff` / `db-diff` / `migrate-ddl`）でも無視されます
+- **ON UPDATE** / **ON DELETE** は値を保持したままロックされます。**Virtual** を OFF に戻すと、元の値が復元されます
+- AI エージェントは、`create-relation` / `update-relation` の `relationType` 引数（既定は `real`、仮想は `virtual`）で指定します。詳しくは [[14. AI エージェント連携|JP‐14.-AI-Agent-Integration]] を参照してください
+
+  ![virtual-relation](images/7-03_virtual-relation.png)
+
+## 7.4 リレーションシップの種類
 
 ### 1:1（一対一）
 
@@ -67,7 +79,7 @@ ERD Designer で多対多を直接引くことはできません。中間テー�
 - **追加属性**: 関連そのものの属性（登録日時、有効期限など）を持たせられます
 - **使用例**: 学生 ↔ 授業、商品 ↔ タグ、ユーザー ↔ ロール
 
-## 7.4 自己参照リレーション
+## 7.5 自己参照リレーション
 
 同じテーブル内の階層構造（従業員 → 上司、カテゴリ → 親カテゴリなど）を表現できます。
 
@@ -83,7 +95,7 @@ ERD Designer で多対多を直接引くことはできません。中間テー�
 > [!IMPORTANT]
 > 自己参照リレーションの線は直線（straight）にできません。直角線（orthogonal）のみが選択可能です。
 
-## 7.5 リレーション線の表示調整
+## 7.6 リレーション線の表示調整
 
 リレーション線を選択すると、線の近くにツールバーが表示されます。
 
@@ -103,19 +115,20 @@ ERD Designer で多対多を直接引くことはできません。中間テー�
 
 リレーション線を選択して `Delete` / `Backspace` キーを押しても削除できます。
 
-## 7.6 リレーションのサマリーカード
+## 7.7 リレーションのサマリーカード
 
 リレーション線を選択すると、コントロールパネルの上にサマリーカードが表示されます。次の内容を一覧できます。
 
 - リレーション名
 - 親テーブルと子テーブル
+- 各側の役割（テーブル名の上に `PARENT (<多重度>)` / `CHILD (<多重度>)` と表示）
 - 対応するカラムの組（親カラムと子カラム）
-- 両側の多重度
-- ON UPDATE / ON DELETE のアクション
+- 2 つのテーブルの間に表示される「references」ラベル付きの矢印（子テーブルから、参照先の親テーブルへ向かいます）
+- ON UPDATE / ON DELETE のアクション。仮想リレーションでは、この行が「Virtual (no FK constraint)」に置き換わり、矢印は破線になります
 
   ![relation-summary-card](images/7-02_relation-summary-card.png)
 
-## 7.7 リレーション名のラベル表示
+## 7.8 リレーション名のラベル表示
 
 設定ボタン（⚙️）→「**Display Style**」→「**Show Relation Names**」を ON にすると、リレーション名がキャンバス上にラベルとして描画されます。
 
@@ -127,7 +140,7 @@ ERD Designer で多対多を直接引くことはできません。中間テー�
 > [!TIP]
 > キャンバス検索（`Ctrl+F`）でリレーションを検索対象にできるのは、「Show Relation Names」が ON のときだけです。
 
-## 7.8 カラムモデルとの関係
+## 7.9 カラムモデルとの関係
 
 外部キーで結ばれたカラムは、親カラムと同じカラムモデルを参照します。そのため以下の制約があります。
 
@@ -137,9 +150,9 @@ ERD Designer で多対多を直接引くことはできません。中間テー�
 
 詳しくは [[8. カラムの共有と再利用|JP‐8.-Column-Share-and-Group]] を参照してください。
 
-## 7.9 DDL への反映
+## 7.10 DDL への反映
 
-DDL エクスポートで「**Foreign Keys**」を有効にすると、`ALTER TABLE ... ADD CONSTRAINT ... FOREIGN KEY` 文が生成され、`ON UPDATE` / `ON DELETE` の設定も出力されます。
+DDL エクスポートで「**Foreign Keys**」を有効にすると、`ALTER TABLE ... ADD CONSTRAINT ... FOREIGN KEY` 文が生成され、`ON UPDATE` / `ON DELETE` の設定も出力されます。仮想リレーション（7.3 を参照）は出力されません。
 
 > [!NOTE]
 > SQLite では、外部キーは `CREATE TABLE` 内のガイダンスコメントとして出力されます。

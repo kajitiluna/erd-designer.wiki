@@ -32,16 +32,28 @@ Double-click a relation line, or select it and click the edit icon on its toolba
 | Field | Contents |
 |---|---|
 | **Relation Name** | The relation name. Displayed as a canvas label while "Show Relation Names" is ON |
+| **Virtual** | A switch (with a help tooltip) to the right of **Relation Name**. When ON, the relation is drawn as a dashed line and no foreign key constraint is created (see 7.3). Default OFF |
 | **Foreign column** | The child table column matching each primary key of the parent table |
 | **Cardinality** | The multiplicity of the parent and child sides: `1` / `0..1` / `0..N` / `1..N` |
-| **ON UPDATE** / **ON DELETE** | The referential action: `RESTRICT` / `SET NULL` / `CASCADE` / `NO ACTION` / `SET DEFAULT` (default `RESTRICT`) |
+| **ON UPDATE** / **ON DELETE** | The referential action: `RESTRICT` / `SET NULL` / `CASCADE` / `NO ACTION` / `SET DEFAULT` (default `RESTRICT`). Locked (greyed out) while **Virtual** is ON |
 
   ![edit-relation](images/7-01_relation-edit.png)
 
 > [!NOTE]
 > Clearing the Relation Name also clears the label displayed on the canvas.
 
-## 7.3 Relationship types
+## 7.3 Virtual relations
+
+Use a virtual relation to draw a logical reference between tables without creating a database constraint (for example, a link that is enforced by the application, or a reference across systems).
+
+- Turn on **Virtual** in the relation edit dialog. A virtual relation is drawn as a dashed line, and the dash length follows the line width
+- It is not output as a foreign key constraint in DDL, is not listed in the `Foreign Key` column of the specification export, and is ignored by the `erd-cli` schema comparisons (`erd-diff`, `db-diff`, `migrate-ddl`)
+- **ON UPDATE** / **ON DELETE** keep their values but are locked while **Virtual** is ON. Turning **Virtual** OFF restores them
+- AI agents set it with the `relationType` argument of `create-relation` / `update-relation` (`real` by default, or `virtual`). See [[14. AI Agent Integration|EN‐14.-AI-Agent-Integration]]
+
+  ![virtual-relation](images/7-03_virtual-relation.png)
+
+## 7.4 Relationship types
 
 ### 1:1 (one-to-one)
 
@@ -67,7 +79,7 @@ ERD Designer cannot draw a many-to-many relationship directly. Create an interme
 - **Extra attributes**: The relationship itself can carry attributes (registration timestamp, expiry date, …)
 - **Use cases**: Students ↔ courses, products ↔ tags, users ↔ roles
 
-## 7.4 Self-referencing relationships
+## 7.5 Self-referencing relationships
 
 Use these for hierarchies within a single table (employee → manager, category → parent category).
 
@@ -83,7 +95,7 @@ Use these for hierarchies within a single table (employee → manager, category 
 > [!IMPORTANT]
 > A self-referencing relation line cannot be straight. Only the orthogonal line style is available.
 
-## 7.5 Adjusting relation lines
+## 7.6 Adjusting relation lines
 
 Selecting a relation line shows a toolbar near the line.
 
@@ -103,19 +115,20 @@ With the orthogonal style, drag the bend points to reroute the line. Corners are
 
 Selecting a relation line and pressing `Delete` / `Backspace` also deletes it.
 
-## 7.6 Relation summary card
+## 7.7 Relation summary card
 
 Selecting a relation line shows a summary card above its control panel. It lists:
 
 - The relation name
 - The parent and child tables
+- The role of each side, shown above the table name as `PARENT (<cardinality>)` or `CHILD (<cardinality>)`
 - The paired columns (parent column and child column)
-- The cardinality on each side
-- The ON UPDATE / ON DELETE actions
+- An arrow labelled "references" between the two tables, pointing from the child table to the parent table it references
+- The ON UPDATE / ON DELETE actions. A virtual relation shows "Virtual (no FK constraint)" here instead, and its arrow is dashed
 
   ![relation-summary-card](images/7-02_relation-summary-card.png)
 
-## 7.7 Relation name labels
+## 7.8 Relation name labels
 
 Turn on the settings button (⚙️) → **Display Style** → **Show Relation Names** to draw relation names as labels on the canvas.
 
@@ -127,7 +140,7 @@ Turn on the settings button (⚙️) → **Display Style** → **Show Relation N
 > [!TIP]
 > Relations can only be included in canvas search (`Ctrl+F`) while "Show Relation Names" is ON.
 
-## 7.8 Relationship with column models
+## 7.9 Relationship with column models
 
 Columns joined by a foreign key reference the same column model as the parent column, which imposes the following restrictions.
 
@@ -137,9 +150,9 @@ Columns joined by a foreign key reference the same column model as the parent co
 
 See [[8. Column Share and Group|EN‐8.-Column-Share-and-Group]] for details.
 
-## 7.9 DDL output
+## 7.10 DDL output
 
-Enabling **Foreign Keys** on DDL export generates `ALTER TABLE ... ADD CONSTRAINT ... FOREIGN KEY` statements, including the `ON UPDATE` / `ON DELETE` settings.
+Enabling **Foreign Keys** on DDL export generates `ALTER TABLE ... ADD CONSTRAINT ... FOREIGN KEY` statements, including the `ON UPDATE` / `ON DELETE` settings. Virtual relations (see 7.3) are not output.
 
 > [!NOTE]
 > On SQLite, foreign keys are emitted as guidance comments inside `CREATE TABLE`.
